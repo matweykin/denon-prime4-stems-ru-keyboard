@@ -1,0 +1,1 @@
+The translated UI resources are derived from EngineX OS 5.3.0.5-r1 by Cd1s and EngineX OS Contributors. EngineX OS is distributed under the MIT License. See the repository root file THIRD_PARTY_NOTICES.md for the full notice.

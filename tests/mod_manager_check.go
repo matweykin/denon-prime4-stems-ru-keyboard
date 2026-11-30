@@ -1,6 +1,7 @@
 // Run from the audited EngineX checkout:
-// go run ../tests/mod_manager_check.go ../dist/ru-keyboard-0.1.1.tar.gz
-// All manager writes stay in a temporary directory, never on a deck.
+// go run ../tests/mod_manager_check.go ../dist/ru-keyboard-0.2.0.tar.gz
+// All manager writes stay in a temporary directory, never on a deck. The
+// device-only lifecycle script is deliberately not enabled on the host Mac.
 package main
 
 import (
@@ -31,7 +32,7 @@ func main() {
 	manager := mods.NewManager(filepath.Join(dir, "media"), ui)
 	mod, err := manager.InstallArchive(bytes.NewReader(archive))
 	must(err)
-	if !mod.Valid || mod.Enabled || mod.QMLCount != 3 || mod.ID != "ru-keyboard" {
+	if !mod.Valid || mod.Enabled || mod.QMLCount < 100 || mod.ID != "ru-keyboard" {
 		panic(fmt.Sprintf("unexpected installed mod: %+v", mod))
 	}
 	raw, err := os.ReadFile(filepath.Join(mod.Dir, "mod.json"))
@@ -39,21 +40,26 @@ func main() {
 	var manifest mods.Manifest
 	must(json.Unmarshal(raw, &manifest))
 	must(mods.ValidateMod(mod.Dir, &manifest))
-	must(manager.SetModEnabled(mod.ID, true))
-	must(manager.ApplyActiveOverlay(""))
+	if manifest.Script != "install-ui.sh" {
+		panic("missing reversible native UI pack installer")
+	}
+	if len(manifest.QMLFiles) != mod.QMLCount {
+		panic("manifest QML count differs from the installed package")
+	}
 	for src, dst := range manifest.QMLFiles {
 		want, err := os.ReadFile(filepath.Join(mod.Dir, src))
 		must(err)
-		got, err := os.ReadFile(filepath.Join(ui, "mods-overlay", dst))
-		must(err)
-		if !bytes.Equal(want, got) {
-			panic("overlay differs: " + dst)
+		if len(want) == 0 {
+			panic("empty resource: " + dst)
 		}
 	}
-	must(manager.SetModEnabled(mod.ID, false))
-	must(manager.ApplyActiveOverlay(""))
-	if _, err := os.Stat(filepath.Join(ui, "mods-overlay")); !os.IsNotExist(err) {
-		panic("disabled overlay was not removed")
+	large, err := os.ReadFile(filepath.Join(mod.Dir, "native-pack/Skins/Embedded/EmbeddedMain.qml"))
+	must(err)
+	if len(large) <= 512*1024 {
+		panic("expected the separately installed large QML resource")
 	}
-	fmt.Println("PASS: upstream Mod Hub install, validation, enable, 3 exact overlays, disable and overlay removal")
+	if _, err := os.Stat(filepath.Join(ui, "mods-overlay")); !os.IsNotExist(err) {
+		panic("the package unexpectedly activated during validation")
+	}
+	fmt.Printf("PASS: upstream Mod Hub install and validation, %d QML overlays, reversible pack resource present\n", mod.QMLCount)
 }

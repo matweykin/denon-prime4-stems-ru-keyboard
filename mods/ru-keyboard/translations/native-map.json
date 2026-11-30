@@ -1,0 +1,2114 @@
+{
+  "base": "EngineX OS 5.3.0.5-r1 / PRIME4 / English UI pack",
+  "imageSha256": "a76b3eaefdb24dab01ec70f2316c0809a6b25d281fa6c03d751437463a1f25e6",
+  "resources": {
+    "qml/native/Skins/Embedded/Items/CreateCollectionButton/CreateCollectionButton.qml": "Skins/Embedded/Items/CreateCollectionButton/CreateCollectionButton.qml",
+    "qml/native/Skins/Embedded/Items/EmbeddedTextInput/EmbeddedTextInputLayout.qml": "Skins/Embedded/Items/EmbeddedTextInput/EmbeddedTextInputLayout.qml",
+    "qml/native/Skins/Embedded/Items/KeyChangeBar/KeyChangeBar.qml": "Skins/Embedded/Items/KeyChangeBar/KeyChangeBar.qml",
+    "qml/native/Skins/Embedded/Items/MessageBoxes/ClearStemsQueueMessageBox.qml": "Skins/Embedded/Items/MessageBoxes/ClearStemsQueueMessageBox.qml",
+    "qml/native/Skins/Embedded/Items/MessageBoxes/ClearTrackListMessageBox.qml": "Skins/Embedded/Items/MessageBoxes/ClearTrackListMessageBox.qml",
+    "qml/native/Skins/Embedded/Items/MessageBoxes/DriveMigrationDialog.qml": "Skins/Embedded/Items/MessageBoxes/DriveMigrationDialog.qml",
+    "qml/native/Skins/Embedded/Items/MessageBoxes/FeatureFlagMessageBox.qml": "Skins/Embedded/Items/MessageBoxes/FeatureFlagMessageBox.qml",
+    "qml/native/Skins/Embedded/Items/MessageBoxes/FileLoadErrorMessageBox.qml": "Skins/Embedded/Items/MessageBoxes/FileLoadErrorMessageBox.qml",
+    "qml/native/Skins/Embedded/Items/MessageBoxes/FirmwareUpdateAvailableMessageBox.qml": "Skins/Embedded/Items/MessageBoxes/FirmwareUpdateAvailableMessageBox.qml",
+    "qml/native/Skins/Embedded/Items/MessageBoxes/ImproperDeviceEjectMessageBox.qml": "Skins/Embedded/Items/MessageBoxes/ImproperDeviceEjectMessageBox.qml",
+    "qml/native/Skins/Embedded/Items/MessageBoxes/LowBatteryWarningMessageBox.qml": "Skins/Embedded/Items/MessageBoxes/LowBatteryWarningMessageBox.qml",
+    "qml/native/Skins/Embedded/Items/MessageBoxes/MidiDevicesMissingDialog.qml": "Skins/Embedded/Items/MessageBoxes/MidiDevicesMissingDialog.qml",
+    "qml/native/Skins/Embedded/Items/MessageBoxes/NewerVersionInformationDialog.qml": "Skins/Embedded/Items/MessageBoxes/NewerVersionInformationDialog.qml",
+    "qml/native/Skins/Embedded/Items/MessageBoxes/OneLibraryMessageBox.qml": "Skins/Embedded/Items/MessageBoxes/OneLibraryMessageBox.qml",
+    "qml/native/Skins/Embedded/Items/MessageBoxes/RecordingPreventsPlaylistDeckMessageBox.qml": "Skins/Embedded/Items/MessageBoxes/RecordingPreventsPlaylistDeckMessageBox.qml",
+    "qml/native/Skins/Embedded/Items/MessageBoxes/RejectedPlaylistBankMessageBox.qml": "Skins/Embedded/Items/MessageBoxes/RejectedPlaylistBankMessageBox.qml",
+    "qml/native/Skins/Embedded/Items/MessageBoxes/SamplerLoadErrorMessageBox.qml": "Skins/Embedded/Items/MessageBoxes/SamplerLoadErrorMessageBox.qml",
+    "qml/native/Skins/Embedded/Items/MessageBoxes/StreamingQualityMismatch.qml": "Skins/Embedded/Items/MessageBoxes/StreamingQualityMismatch.qml",
+    "qml/native/Skins/Embedded/Items/MessageBoxes/TimeSyncDialog.qml": "Skins/Embedded/Items/MessageBoxes/TimeSyncDialog.qml",
+    "qml/native/Skins/Embedded/Items/MessageBoxes/TimeZoneErrorDialog.qml": "Skins/Embedded/Items/MessageBoxes/TimeZoneErrorDialog.qml",
+    "qml/native/Skins/Embedded/Items/MessageBoxes/UnsupportedPlaylistBankMessageBox.qml": "Skins/Embedded/Items/MessageBoxes/UnsupportedPlaylistBankMessageBox.qml",
+    "qml/native/Skins/Embedded/Items/MessageBoxes/UnsupportedStorageDeviceDetectedMessageBox.qml": "Skins/Embedded/Items/MessageBoxes/UnsupportedStorageDeviceDetectedMessageBox.qml",
+    "qml/native/Skins/Embedded/Items/NewFeaturePopup.qml": "Skins/Embedded/Items/NewFeaturePopup.qml",
+    "qml/native/Skins/Embedded/Items/Pads/PadModeSelectDialogue.qml": "Skins/Embedded/Items/Pads/PadModeSelectDialogue.qml",
+    "qml/native/Skins/Embedded/Items/PausePlayingDeckHint.qml": "Skins/Embedded/Items/PausePlayingDeckHint.qml",
+    "qml/native/Skins/Embedded/Items/PowerLossIndicator.qml": "Skins/Embedded/Items/PowerLossIndicator.qml",
+    "qml/native/Skins/Embedded/Items/PreferenceOverlay/PreferenceOverlay.qml": "Skins/Embedded/Items/PreferenceOverlay/PreferenceOverlay.qml",
+    "qml/native/Skins/Embedded/Items/SplashScreenWithAcknowledgement.qml": "Skins/Embedded/Items/SplashScreenWithAcknowledgement.qml",
+    "qml/native/Skins/Embedded/Items/TrackEditors/CueEditor/Buttons/CueEditorCloseButton.qml": "Skins/Embedded/Items/TrackEditors/CueEditor/Buttons/CueEditorCloseButton.qml",
+    "qml/native/Skins/Embedded/Items/TrackEditors/CueEditor/Buttons/CueEditorResetButton.qml": "Skins/Embedded/Items/TrackEditors/CueEditor/Buttons/CueEditorResetButton.qml",
+    "qml/native/Skins/Embedded/Items/TrackEditors/GridEditor/Buttons/GridEditorDoneButton.qml": "Skins/Embedded/Items/TrackEditors/GridEditor/Buttons/GridEditorDoneButton.qml",
+    "qml/native/Skins/Embedded/Items/TrackEditors/GridEditor/Buttons/GridEditorResetButton.qml": "Skins/Embedded/Items/TrackEditors/GridEditor/Buttons/GridEditorResetButton.qml",
+    "qml/native/Skins/Embedded/Items/TrackEditors/KeyEditor/Buttons/KeyEditorDoneButton.qml": "Skins/Embedded/Items/TrackEditors/KeyEditor/Buttons/KeyEditorDoneButton.qml",
+    "qml/native/Skins/Embedded/Items/TrackInfo.qml": "Skins/Embedded/Items/TrackInfo.qml",
+    "qml/native/Skins/Embedded/Views/ATDebug/ATDebugPanel.qml": "Skins/Embedded/Views/ATDebug/ATDebugPanel.qml",
+    "qml/native/Skins/Embedded/Views/Bluetooth/BluetoothDeviceInfoDialog.qml": "Skins/Embedded/Views/Bluetooth/BluetoothDeviceInfoDialog.qml",
+    "qml/native/Skins/Embedded/Views/Bluetooth/BluetoothSelect.qml": "Skins/Embedded/Views/Bluetooth/BluetoothSelect.qml",
+    "qml/native/Skins/Embedded/Views/BrowseView/BrowseView.qml": "Skins/Embedded/Views/BrowseView/BrowseView.qml",
+    "qml/native/Skins/Embedded/Views/BrowseView/Components/BreadcrumbView/AddedHint.qml": "Skins/Embedded/Views/BrowseView/Components/BreadcrumbView/AddedHint.qml",
+    "qml/native/Skins/Embedded/Views/BrowseView/Components/BreadcrumbView/BreadcrumbStackView.qml": "Skins/Embedded/Views/BrowseView/Components/BreadcrumbView/BreadcrumbStackView.qml",
+    "qml/native/Skins/Embedded/Views/BrowseView/Components/BreadcrumbView/BreadcrumbViewHeader.qml": "Skins/Embedded/Views/BrowseView/Components/BreadcrumbView/BreadcrumbViewHeader.qml",
+    "qml/native/Skins/Embedded/Views/BrowseView/Components/BreadcrumbView/BreadcrumbViewListEntryDelegate.qml": "Skins/Embedded/Views/BrowseView/Components/BreadcrumbView/BreadcrumbViewListEntryDelegate.qml",
+    "qml/native/Skins/Embedded/Views/BrowseView/Components/Components/FetchMore.qml": "Skins/Embedded/Views/BrowseView/Components/Components/FetchMore.qml",
+    "qml/native/Skins/Embedded/Views/BrowseView/Components/Components/SamplerLoadHint.qml": "Skins/Embedded/Views/BrowseView/Components/Components/SamplerLoadHint.qml",
+    "qml/native/Skins/Embedded/Views/BrowseView/Components/Craylist.qml": "Skins/Embedded/Views/BrowseView/Components/Craylist.qml",
+    "qml/native/Skins/Embedded/Views/BrowseView/Components/Files.qml": "Skins/Embedded/Views/BrowseView/Components/Files.qml",
+    "qml/native/Skins/Embedded/Views/BrowseView/Components/Filters.qml": "Skins/Embedded/Views/BrowseView/Components/Filters.qml",
+    "qml/native/Skins/Embedded/Views/BrowseView/Components/Historylist.qml": "Skins/Embedded/Views/BrowseView/Components/Historylist.qml",
+    "qml/native/Skins/Embedded/Views/BrowseView/Components/RetryingHint.qml": "Skins/Embedded/Views/BrowseView/Components/RetryingHint.qml",
+    "qml/native/Skins/Embedded/Views/BrowseView/Components/Search.qml": "Skins/Embedded/Views/BrowseView/Components/Search.qml",
+    "qml/native/Skins/Embedded/Views/BrowseView/Components/SearchMenuDialog.qml": "Skins/Embedded/Views/BrowseView/Components/SearchMenuDialog.qml",
+    "qml/native/Skins/Embedded/Views/BrowseView/Components/SortMenu/SortMenuDialog.qml": "Skins/Embedded/Views/BrowseView/Components/SortMenu/SortMenuDialog.qml",
+    "qml/native/Skins/Embedded/Views/BrowseView/Components/TrackList.qml": "Skins/Embedded/Views/BrowseView/Components/TrackList.qml",
+    "qml/native/Skins/Embedded/Views/BrowseView/Components/UpdatingHint.qml": "Skins/Embedded/Views/BrowseView/Components/UpdatingHint.qml",
+    "qml/native/Skins/Embedded/Views/BrowserSource/ConnectedSource.qml": "Skins/Embedded/Views/BrowserSource/ConnectedSource.qml",
+    "qml/native/Skins/Embedded/Views/BrowserSource/SourceScreen.qml": "Skins/Embedded/Views/BrowserSource/SourceScreen.qml",
+    "qml/native/Skins/Embedded/Views/BrowserSource/SourceScreenHeader.qml": "Skins/Embedded/Views/BrowserSource/SourceScreenHeader.qml",
+    "qml/native/Skins/Embedded/Views/Common/BeatGridEditView/BeatGridEditView.qml": "Skins/Embedded/Views/Common/BeatGridEditView/BeatGridEditView.qml",
+    "qml/native/Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/DecreaseBpm.qml": "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/DecreaseBpm.qml",
+    "qml/native/Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/DeleteAnchor.qml": "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/DeleteAnchor.qml",
+    "qml/native/Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/DoubleTempo.qml": "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/DoubleTempo.qml",
+    "qml/native/Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/HalveTempo.qml": "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/HalveTempo.qml",
+    "qml/native/Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/IncreaseBpm.qml": "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/IncreaseBpm.qml",
+    "qml/native/Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/InsertAnchor.qml": "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/InsertAnchor.qml",
+    "qml/native/Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/Lock.qml": "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/Lock.qml",
+    "qml/native/Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/Reset.qml": "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/Reset.qml",
+    "qml/native/Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/ShiftDownbeatLeft.qml": "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/ShiftDownbeatLeft.qml",
+    "qml/native/Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/ShiftDownbeatRight.qml": "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/ShiftDownbeatRight.qml",
+    "qml/native/Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/ShiftGridLeft.qml": "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/ShiftGridLeft.qml",
+    "qml/native/Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/ShiftGridRight.qml": "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/ShiftGridRight.qml",
+    "qml/native/Skins/Embedded/Views/Common/CueEditView/CommonCueEditView.qml": "Skins/Embedded/Views/Common/CueEditView/CommonCueEditView.qml",
+    "qml/native/Skins/Embedded/Views/Common/DeviceList/DeviceListEntry.qml": "Skins/Embedded/Views/Common/DeviceList/DeviceListEntry.qml",
+    "qml/native/Skins/Embedded/Views/Common/GridEditView/CommonGridEditView.qml": "Skins/Embedded/Views/Common/GridEditView/CommonGridEditView.qml",
+    "qml/native/Skins/Embedded/Views/Common/Sidebar/LegacySidebar.qml": "Skins/Embedded/Views/Common/Sidebar/LegacySidebar.qml",
+    "qml/native/Skins/Embedded/Views/Common/Waveform/Waveform.qml": "Skins/Embedded/Views/Common/Waveform/Waveform.qml",
+    "qml/native/Skins/Embedded/Views/Common/Waveform/WaveformLineInHint.qml": "Skins/Embedded/Views/Common/Waveform/WaveformLineInHint.qml",
+    "qml/native/Skins/Embedded/Views/Common/WaveformOverview/WaveformOverview.qml": "Skins/Embedded/Views/Common/WaveformOverview/WaveformOverview.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/BeatGridEdit.qml": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/BeatGridEdit.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/BluetoothVolume.qml": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/BluetoothVolume.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/CCContinue.qml": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/CCContinue.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/CCCrossfaderCurve.qml": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/CCCrossfaderCurve.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/CCCrossfaderEnable.qml": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/CCCrossfaderEnable.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/CCStopTime.qml": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/CCStopTime.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/ComputerMode.qml": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/ComputerMode.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/DayModeEnable.qml": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/DayModeEnable.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/ExternalSoftwareFx.qml": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/ExternalSoftwareFx.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/MixerMenuEnable.qml": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/MixerMenuEnable.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/PitchRange.qml": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/PitchRange.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/Range/StringListTranslatorRangeSelector.qml": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/Range/StringListTranslatorRangeSelector.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/RecordStatus.qml": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/RecordStatus.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/SamplerVolumeLevel.qml": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/SamplerVolumeLevel.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/UberEntries/Entries/Record.qml": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/UberEntries/Entries/Record.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/UberEntries/Entries/SourceSelect.qml": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/UberEntries/Entries/SourceSelect.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/UberEntries/Entries/UberSoundSwitch.qml": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/UberEntries/Entries/UberSoundSwitch.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/ControlCenterTab.qml": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenterTab.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/LayoutManagerTab.qml": "Skins/Embedded/Views/ControlCenter/Tabs/LayoutManagerTab.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/AboutTabContent.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/AboutTabContent.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/AdvancedInfoTabContent.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/AdvancedInfoTabContent.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/DebugTabContent.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/DebugTabContent.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/AudioDropoutEntry.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/AudioDropoutEntry.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/ColorPickerReset.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/ColorPickerReset.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/Devices.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/Devices.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/FakeAcBatteryPower.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/FakeAcBatteryPower.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/FakeAcCharging.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/FakeAcCharging.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/Network.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/Network.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/PhotoAlbumEntry.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/PhotoAlbumEntry.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/RecordingGain.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/RecordingGain.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/ResetAllocationsCounter.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/ResetAllocationsCounter.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/ResetXRunCounter.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/ResetXRunCounter.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/RestartNetwork.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/RestartNetwork.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/StartProductionTestApplication.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/StartProductionTestApplication.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/StartSystemTests.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/StartSystemTests.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/SystemDate.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/SystemDate.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/ThemeToggle.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/ThemeToggle.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/ToggleRotation.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/ToggleRotation.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/FeatureTabContent.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/FeatureTabContent.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/DeviceTabContent.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/DeviceTabContent.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/DisplayTabContent.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/DisplayTabContent.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/AbletonLinkDelayCompensation.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/AbletonLinkDelayCompensation.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Analytics.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Analytics.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/AuxEq.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/AuxEq.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/BPMFilterTolerance.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/BPMFilterTolerance.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/BPMRange.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/BPMRange.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Base/EqSection.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Base/EqSection.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/BrowseEncoderBehavior.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/BrowseEncoderBehavior.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CensorBehavior.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CensorBehavior.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ClockFormat.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ClockFormat.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CloudServices.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CloudServices.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CollectionBrowseBehavior.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CollectionBrowseBehavior.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Continue.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Continue.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CrossfaderCalibration.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CrossfaderCalibration.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CrossfaderCurve.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CrossfaderCurve.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CrossfaderEnable.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CrossfaderEnable.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CueLoopQuantization.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CueLoopQuantization.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CueSoloMode.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CueSoloMode.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DJFxEnable.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DJFxEnable.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DeckCount.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DeckCount.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DeckLayout.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DeckLayout.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DeckStyle.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DeckStyle.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DeckSwap.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DeckSwap.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DefaultBeatJump.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DefaultBeatJump.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DefaultLoopSize.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DefaultLoopSize.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DefaultSpeedRange.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DefaultSpeedRange.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DisplayAlbumArt.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DisplayAlbumArt.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/EffectSelectBehavior.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/EffectSelectBehavior.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/EqType.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/EqType.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/FactoryReset.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/FactoryReset.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/FilterExtremeType.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/FilterExtremeType.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/FilterResonance.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/FilterResonance.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/GatherDebugInformation.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/GatherDebugInformation.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/GeneralFxSettings.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/GeneralFxSettings.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/HeadphoneGain.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/HeadphoneGain.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/HideTitleArtist.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/HideTitleArtist.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/HotCueCountdown.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/HotCueCountdown.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/IsoEqHighXover.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/IsoEqHighXover.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/IsoEqLowXover.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/IsoEqLowXover.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/KeyAdjust.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/KeyAdjust.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/KeyFilter.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/KeyFilter.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/KeyNotation.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/KeyNotation.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/KeySyncMode.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/KeySyncMode.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/LayoutViewTab.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/LayoutViewTab.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Legal.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Legal.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/LightingServices.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/LightingServices.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/LinkBeatJumpLoopSize.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/LinkBeatJumpLoopSize.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/LoadPreferencesDialog.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/LoadPreferencesDialog.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/LockPlayingDeck.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/LockPlayingDeck.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MPCeLEDBloom.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MPCeLEDBloom.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MainFxSettings.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MainFxSettings.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MaintainPlayState.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MaintainPlayState.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MasterLimiter.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MasterLimiter.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Mic1Eq.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Mic1Eq.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Mic2Eq.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Mic2Eq.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicAntiFeedback.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicAntiFeedback.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicAttenuationCombined.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicAttenuationCombined.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicAttenuationIndividual.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicAttenuationIndividual.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicAttenuationSoftware.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicAttenuationSoftware.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicFxAmount.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicFxAmount.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicFxSection.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicFxSection.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicFxSelectEffect.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicFxSelectEffect.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicOtherSection.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicOtherSection.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicTalkoverLevel.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicTalkoverLevel.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicTalkoverResume.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicTalkoverResume.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicThreshold.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicThreshold.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicToBooth.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicToBooth.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicToHeadphones.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicToHeadphones.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicToZone.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicToZone.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MirrorFxBanks.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MirrorFxBanks.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MotorizedPlatterStart.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MotorizedPlatterStart.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MotorizedPlatterTorque.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MotorizedPlatterTorque.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MoveCueToLoopIn.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MoveCueToLoopIn.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/NeedleLock.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/NeedleLock.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/NoiseSweepLevel.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/NoiseSweepLevel.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/NudgeSensitivity.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/NudgeSensitivity.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/OnAirMode.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/OnAirMode.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/OtherUpdates.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/OtherUpdates.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/OutputEQ.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/OutputEQ.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PadLock.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PadLock.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PadsViewEnable.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PadsViewEnable.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PausedHotCueBehaviour.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PausedHotCueBehaviour.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PausedSavedLoopBehavior.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PausedSavedLoopBehavior.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PerformanceLibraryEnable.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PerformanceLibraryEnable.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PerformanceViewEnable.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PerformanceViewEnable.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PitchBendBehavior.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PitchBendBehavior.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PitchControlType.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PitchControlType.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PlatterCalibration.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PlatterCalibration.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PlayerNumber.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PlayerNumber.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PlayheadPosition.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PlayheadPosition.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PlaylistCrossfadeTime.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PlaylistCrossfadeTime.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PrefsSavePreferences.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PrefsSavePreferences.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PreviewVolume.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PreviewVolume.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ProfileIndicators.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ProfileIndicators.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ResetEffects.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ResetEffects.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ResetPlayedTracks.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ResetPlayedTracks.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SamplerOutput.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SamplerOutput.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SavedLoopBehaviour.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SavedLoopBehaviour.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ScratchMode.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ScratchMode.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ScreenBrightness.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ScreenBrightness.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ScreenBrightnessOnBattery.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ScreenBrightnessOnBattery.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ScreensaverEntry.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ScreensaverEntry.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SendMicToSpeakers.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SendMicToSpeakers.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ShowLayerB.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ShowLayerB.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SplitCueOutput.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SplitCueOutput.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/StemFxBehavior.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/StemFxBehavior.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/StemsList.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/StemsList.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/StopTime.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/StopTime.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SumToMono.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SumToMono.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SweepFxSettings.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SweepFxSettings.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SyncButtonAction.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SyncButtonAction.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SyncIndicator.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SyncIndicator.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SyncMode.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SyncMode.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Time.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Time.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TimeFormat.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TimeFormat.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TimeZone.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TimeZone.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TimeZoneAutoset.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TimeZoneAutoset.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Today.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Today.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackEndWarning.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackEndWarning.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackOverviewStyle.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackOverviewStyle.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackPreview.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackPreview.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackSpeed.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackSpeed.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackStartPosition.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackStartPosition.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackTitle.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackTitle.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TransitionFxDisarm.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TransitionFxDisarm.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TransitionFxSection.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TransitionFxSection.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TransitionFxSelectEffect.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TransitionFxSelectEffect.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TurntableMode.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TurntableMode.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Update.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Update.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/UpdateFirmware.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/UpdateFirmware.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/VUMeterMode.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/VUMeterMode.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/WaveformCount.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/WaveformCount.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/WaveformOrientation.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/WaveformOrientation.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/WaveformStyle.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/WaveformStyle.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/XFaderCutInLeft.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/XFaderCutInLeft.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/XFaderCutInRight.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/XFaderCutInRight.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/private/ConsoleColorSelect.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/private/ConsoleColorSelect.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/private/DualLayerColorSelect.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/private/DualLayerColorSelect.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/private/PrefsColorWheelText.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/private/PrefsColorWheelText.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/LibraryTabContent.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/LibraryTabContent.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/MixerTabContent.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/MixerTabContent.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/PlaybackTabContent.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/PlaybackTabContent.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/SafetyTabContent.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/SafetyTabContent.qml",
+    "qml/native/Skins/Embedded/Views/ControlCenter/Tabs/Preferences/ServicesTabContent.qml": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/ServicesTabContent.qml",
+    "qml/native/Skins/Embedded/Views/DateTime/TimeZoneSelect.qml": "Skins/Embedded/Views/DateTime/TimeZoneSelect.qml",
+    "qml/native/Skins/Embedded/Views/DeckInfos/Components/ViewSwitchButtons.qml": "Skins/Embedded/Views/DeckInfos/Components/ViewSwitchButtons.qml",
+    "qml/native/Skins/Embedded/Views/DriveSelect/CloudStorageSelect.qml": "Skins/Embedded/Views/DriveSelect/CloudStorageSelect.qml",
+    "qml/native/Skins/Embedded/Views/EngineConnect/EngineConnect.qml": "Skins/Embedded/Views/EngineConnect/EngineConnect.qml",
+    "qml/native/Skins/Embedded/Views/EngineConnect/Layer.qml": "Skins/Embedded/Views/EngineConnect/Layer.qml",
+    "qml/native/Skins/Embedded/Views/MainView/CompactBrowser/CompactBrowser.qml": "Skins/Embedded/Views/MainView/CompactBrowser/CompactBrowser.qml",
+    "qml/native/Skins/Embedded/Views/MainView/Components/AutoPlay.qml": "Skins/Embedded/Views/MainView/Components/AutoPlay.qml",
+    "qml/native/Skins/Embedded/Views/MainView/Components/JP07SyncIndicator.qml": "Skins/Embedded/Views/MainView/Components/JP07SyncIndicator.qml",
+    "qml/native/Skins/Embedded/Views/MainView/Fx/DJFxSpinner.qml": "Skins/Embedded/Views/MainView/Fx/DJFxSpinner.qml",
+    "qml/native/Skins/Embedded/Views/MainView/Fx/SweepFxSelectCarousel.qml": "Skins/Embedded/Views/MainView/Fx/SweepFxSelectCarousel.qml",
+    "qml/native/Skins/Embedded/Views/MainView/Fx/TransitionFxSelectCarousel.qml": "Skins/Embedded/Views/MainView/Fx/TransitionFxSelectCarousel.qml",
+    "qml/native/Skins/Embedded/Views/MainView/PlaylistDeckTracklist/ErrorOverlay.qml": "Skins/Embedded/Views/MainView/PlaylistDeckTracklist/ErrorOverlay.qml",
+    "qml/native/Skins/Embedded/Views/MainView/PlaylistDeckTracklist/PlaylistDeckTracklist.qml": "Skins/Embedded/Views/MainView/PlaylistDeckTracklist/PlaylistDeckTracklist.qml",
+    "qml/native/Skins/Embedded/Views/Match/MatchSettingsDeckEntry.qml": "Skins/Embedded/Views/Match/MatchSettingsDeckEntry.qml",
+    "qml/native/Skins/Embedded/Views/Match/MatchSettingsFollowLeadEntry.qml": "Skins/Embedded/Views/Match/MatchSettingsFollowLeadEntry.qml",
+    "qml/native/Skins/Embedded/Views/Match/MatchSettingsHeader.qml": "Skins/Embedded/Views/Match/MatchSettingsHeader.qml",
+    "qml/native/Skins/Embedded/Views/MixerMenu/Items/AdvancedButton.qml": "Skins/Embedded/Views/MixerMenu/Items/AdvancedButton.qml",
+    "qml/native/Skins/Embedded/Views/MixerMenu/MixerMenu.qml": "Skins/Embedded/Views/MixerMenu/MixerMenu.qml",
+    "qml/native/Skins/Embedded/Views/MixerMenu/Pages/ChannelsPageItems/CrossfaderAssign.qml": "Skins/Embedded/Views/MixerMenu/Pages/ChannelsPageItems/CrossfaderAssign.qml",
+    "qml/native/Skins/Embedded/Views/MixerMenu/Pages/ChannelsPageItems/FxAssign.qml": "Skins/Embedded/Views/MixerMenu/Pages/ChannelsPageItems/FxAssign.qml",
+    "qml/native/Skins/Embedded/Views/MixerMenu/Pages/ChannelsPageItems/InputSelect.qml": "Skins/Embedded/Views/MixerMenu/Pages/ChannelsPageItems/InputSelect.qml",
+    "qml/native/Skins/Embedded/Views/MixerMenu/Pages/CrossfaderPage/Items/FaderStartLeft.qml": "Skins/Embedded/Views/MixerMenu/Pages/CrossfaderPage/Items/FaderStartLeft.qml",
+    "qml/native/Skins/Embedded/Views/MixerMenu/Pages/CrossfaderPage/Items/FaderStartRight.qml": "Skins/Embedded/Views/MixerMenu/Pages/CrossfaderPage/Items/FaderStartRight.qml",
+    "qml/native/Skins/Embedded/Views/MixerMenu/Pages/CrossfaderPage/Items/MixerMenuCrossfaderCurve.qml": "Skins/Embedded/Views/MixerMenu/Pages/CrossfaderPage/Items/MixerMenuCrossfaderCurve.qml",
+    "qml/native/Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/MixerMenuMicAntiFeedback.qml": "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/MixerMenuMicAntiFeedback.qml",
+    "qml/native/Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/MixerMenuMicFxAmount.qml": "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/MixerMenuMicFxAmount.qml",
+    "qml/native/Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/MixerMenuSendMicToSpeakers.qml": "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/MixerMenuSendMicToSpeakers.qml",
+    "qml/native/Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/SendMicTo.qml": "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/SendMicTo.qml",
+    "qml/native/Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/SendMicToBooth.qml": "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/SendMicToBooth.qml",
+    "qml/native/Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/SendMicToHeadphones.qml": "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/SendMicToHeadphones.qml",
+    "qml/native/Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/SendMicToZone.qml": "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/SendMicToZone.qml",
+    "qml/native/Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Sections/MicrophoneGeneralSection.qml": "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Sections/MicrophoneGeneralSection.qml",
+    "qml/native/Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Items/MainVUMeter.qml": "Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Items/MainVUMeter.qml",
+    "qml/native/Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Items/MixerMenuOutputEQEntry.qml": "Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Items/MixerMenuOutputEQEntry.qml",
+    "qml/native/Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Items/OutputGain.qml": "Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Items/OutputGain.qml",
+    "qml/native/Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Items/SendToZoneOut.qml": "Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Items/SendToZoneOut.qml",
+    "qml/native/Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Sections/OutputGeneralSection.qml": "Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Sections/OutputGeneralSection.qml",
+    "qml/native/Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Sections/RoutingSection.qml": "Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Sections/RoutingSection.qml",
+    "qml/native/Skins/Embedded/Views/OnBoarding/OutOfBoxUpdateBuildNotAvailable.qml": "Skins/Embedded/Views/OnBoarding/OutOfBoxUpdateBuildNotAvailable.qml",
+    "qml/native/Skins/Embedded/Views/OnBoarding/OutOfBoxUpdateBuildVersionDownload.qml": "Skins/Embedded/Views/OnBoarding/OutOfBoxUpdateBuildVersionDownload.qml",
+    "qml/native/Skins/Embedded/Views/OnBoarding/OutOfBoxUpdateProfileLogin.qml": "Skins/Embedded/Views/OnBoarding/OutOfBoxUpdateProfileLogin.qml",
+    "qml/native/Skins/Embedded/Views/OnBoarding/OutOfBoxWelcome.qml": "Skins/Embedded/Views/OnBoarding/OutOfBoxWelcome.qml",
+    "qml/native/Skins/Embedded/Views/OutputEQ/OutputEQFooter.qml": "Skins/Embedded/Views/OutputEQ/OutputEQFooter.qml",
+    "qml/native/Skins/Embedded/Views/OutputEQ/OutputEQOverlay.qml": "Skins/Embedded/Views/OutputEQ/OutputEQOverlay.qml",
+    "qml/native/Skins/Embedded/Views/Preferences/Components/ColorWheelText.qml": "Skins/Embedded/Views/Preferences/Components/ColorWheelText.qml",
+    "qml/native/Skins/Embedded/Views/Preferences/Components/JP07PlayerColorSelect.qml": "Skins/Embedded/Views/Preferences/Components/JP07PlayerColorSelect.qml",
+    "qml/native/Skins/Embedded/Views/Preferences/Components/RebootToUpdateEntry.qml": "Skins/Embedded/Views/Preferences/Components/RebootToUpdateEntry.qml",
+    "qml/native/Skins/Embedded/Views/Preferences/Components/SavePreferences.qml": "Skins/Embedded/Views/Preferences/Components/SavePreferences.qml",
+    "qml/native/Skins/Embedded/Views/Preferences/Components/SoundSwitchEntry.qml": "Skins/Embedded/Views/Preferences/Components/SoundSwitchEntry.qml",
+    "qml/native/Skins/Embedded/Views/Profiles/NoInternetPanel.qml": "Skins/Embedded/Views/Profiles/NoInternetPanel.qml",
+    "qml/native/Skins/Embedded/Views/Profiles/PairingInfoPanel.qml": "Skins/Embedded/Views/Profiles/PairingInfoPanel.qml",
+    "qml/native/Skins/Embedded/Views/Profiles/ProfilesLoginHeader.qml": "Skins/Embedded/Views/Profiles/ProfilesLoginHeader.qml",
+    "qml/native/Skins/Embedded/Views/Profiles/ProfilesPairingContent.qml": "Skins/Embedded/Views/Profiles/ProfilesPairingContent.qml",
+    "qml/native/Skins/Embedded/Views/Profiles/ProfilesStreamingProviderPairingContent.qml": "Skins/Embedded/Views/Profiles/ProfilesStreamingProviderPairingContent.qml",
+    "qml/native/Skins/Embedded/Views/Profiles/ProfilesSuccessfulContent.qml": "Skins/Embedded/Views/Profiles/ProfilesSuccessfulContent.qml",
+    "qml/native/Skins/Embedded/Views/Profiles/SearchingPanel.qml": "Skins/Embedded/Views/Profiles/SearchingPanel.qml",
+    "qml/native/Skins/Embedded/Views/RecordingView/RecDestinationSelect.qml": "Skins/Embedded/Views/RecordingView/RecDestinationSelect.qml",
+    "qml/native/Skins/Embedded/Views/RecordingView/RecInterruptedDialog.qml": "Skins/Embedded/Views/RecordingView/RecInterruptedDialog.qml",
+    "qml/native/Skins/Embedded/Views/RemoteDeckPicker/RemoteDeckPickerDeck.qml": "Skins/Embedded/Views/RemoteDeckPicker/RemoteDeckPickerDeck.qml",
+    "qml/native/Skins/Embedded/Views/SelectPlaylistDeckMenu/SelectPlaylistDeckInfoGrid.qml": "Skins/Embedded/Views/SelectPlaylistDeckMenu/SelectPlaylistDeckInfoGrid.qml",
+    "qml/native/Skins/Embedded/Views/StatusBar/Buttons/CancelSearchButton.qml": "Skins/Embedded/Views/StatusBar/Buttons/CancelSearchButton.qml",
+    "qml/native/Skins/Embedded/Views/StorageMode/StorageModeOverlay.qml": "Skins/Embedded/Views/StorageMode/StorageModeOverlay.qml",
+    "qml/native/Skins/Embedded/Views/Streaming/CloudDialog.qml": "Skins/Embedded/Views/Streaming/CloudDialog.qml",
+    "qml/native/Skins/Embedded/Views/Streaming/CloudUtilityDialog.qml": "Skins/Embedded/Views/Streaming/CloudUtilityDialog.qml",
+    "qml/native/Skins/Embedded/Views/Streaming/OfflineLibraryAuthorizationEntry.qml": "Skins/Embedded/Views/Streaming/OfflineLibraryAuthorizationEntry.qml",
+    "qml/native/Skins/Embedded/Views/Streaming/OfflineLibraryManagementDialog.qml": "Skins/Embedded/Views/Streaming/OfflineLibraryManagementDialog.qml",
+    "qml/native/Skins/Embedded/Views/Streaming/Streaming.qml": "Skins/Embedded/Views/Streaming/Streaming.qml",
+    "qml/native/Skins/Embedded/Views/Streaming/StreamingAcceptDenyDialog.qml": "Skins/Embedded/Views/Streaming/StreamingAcceptDenyDialog.qml",
+    "qml/native/Skins/Embedded/Views/Streaming/StreamingConnectedAccountsDialog.qml": "Skins/Embedded/Views/Streaming/StreamingConnectedAccountsDialog.qml",
+    "qml/native/Skins/Embedded/Views/Streaming/StreamingDialog.qml": "Skins/Embedded/Views/Streaming/StreamingDialog.qml",
+    "qml/native/Skins/Embedded/Views/Streaming/StreamingFiles.qml": "Skins/Embedded/Views/Streaming/StreamingFiles.qml",
+    "qml/native/Skins/Embedded/Views/Streaming/StreamingFilter.qml": "Skins/Embedded/Views/Streaming/StreamingFilter.qml",
+    "qml/native/Skins/Embedded/Views/Streaming/StreamingLoginDialog.qml": "Skins/Embedded/Views/Streaming/StreamingLoginDialog.qml",
+    "qml/native/Skins/Embedded/Views/Streaming/StreamingNoSourceAvailableDialog.qml": "Skins/Embedded/Views/Streaming/StreamingNoSourceAvailableDialog.qml",
+    "qml/native/Skins/Embedded/Views/Streaming/StreamingPairingDialog.qml": "Skins/Embedded/Views/Streaming/StreamingPairingDialog.qml",
+    "qml/native/Skins/Embedded/Views/Streaming/StreamingPlaylists.qml": "Skins/Embedded/Views/Streaming/StreamingPlaylists.qml",
+    "qml/native/Skins/Embedded/Views/Streaming/StreamingUtilityDialog.qml": "Skins/Embedded/Views/Streaming/StreamingUtilityDialog.qml",
+    "qml/native/Skins/Embedded/Views/TouchFx/TouchFxViewLowerBar.qml": "Skins/Embedded/Views/TouchFx/TouchFxViewLowerBar.qml",
+    "qml/native/Skins/Embedded/Views/WifiSelect/WifiInformationDialog.qml": "Skins/Embedded/Views/WifiSelect/WifiInformationDialog.qml",
+    "qml/native/Skins/Embedded/Views/WifiSelect/WifiListEntry.qml": "Skins/Embedded/Views/WifiSelect/WifiListEntry.qml",
+    "qml/native/Skins/Embedded/Views/WifiSelect/WifiLoginDialog.qml": "Skins/Embedded/Views/WifiSelect/WifiLoginDialog.qml",
+    "qml/native/Skins/Embedded/Views/WifiSelect/WifiLoginFailed.qml": "Skins/Embedded/Views/WifiSelect/WifiLoginFailed.qml",
+    "qml/native/Skins/Embedded/Views/WifiSelect/WifiSelectHeader.qml": "Skins/Embedded/Views/WifiSelect/WifiSelectHeader.qml",
+    "qml/native/Skins/EngineOS/UI/CompositeControls/CrossfaderCalibration/CrossfaderCalibrationView.qml": "Skins/EngineOS/UI/CompositeControls/CrossfaderCalibration/CrossfaderCalibrationView.qml",
+    "qml/native/Skins/EngineOS/UI/CompositeControls/Deck/MicroDeck.qml": "Skins/EngineOS/UI/CompositeControls/Deck/MicroDeck.qml",
+    "qml/native/Skins/EngineOS/UI/CompositeControls/MediaDeck/ComputerDeckInfo.qml": "Skins/EngineOS/UI/CompositeControls/MediaDeck/ComputerDeckInfo.qml",
+    "qml/native/Skins/EngineOS/UI/Controls/IdCard.qml": "Skins/EngineOS/UI/Controls/IdCard.qml"
+  },
+  "sourceSha256": {
+    "Skins/Embedded/Items/CreateCollectionButton/CreateCollectionButton.qml": "78f4f467270fb61d91c565565f85a78b3403adea13cf08494160add96d0e7ca9",
+    "Skins/Embedded/Items/EmbeddedTextInput/EmbeddedTextInputLayout.qml": "d3d7cbb1bbae57107ea231b320e28d582f65540bb55ea21713b94832e3a5a64f",
+    "Skins/Embedded/Items/KeyChangeBar/KeyChangeBar.qml": "9d7f79ee8f71b5c2cf54f8110597316367df4dddc91e82aad42c4016799aacf1",
+    "Skins/Embedded/Items/MessageBoxes/ClearStemsQueueMessageBox.qml": "e0a67d75b0518d73f6ea62eb463b1e3478d22093b1c66b9e16e6f90a6ac6dbc8",
+    "Skins/Embedded/Items/MessageBoxes/ClearTrackListMessageBox.qml": "c322038bf656daa6d6ef2aec1605125d756a2f5fd7b4fe40e4c37783588c3a9d",
+    "Skins/Embedded/Items/MessageBoxes/DriveMigrationDialog.qml": "0cd0c646ba0fcd44655485ebdbc5d469ee1ecc8c404111fdc219d9ed561fb516",
+    "Skins/Embedded/Items/MessageBoxes/FeatureFlagMessageBox.qml": "a8ca81ecea5b340cae120da3559652d84f8bbdaa526e03258e7fa2edaeef5dbe",
+    "Skins/Embedded/Items/MessageBoxes/FileLoadErrorMessageBox.qml": "a1a56cb2ac5f01f7f0da5b32e53099bc4c37fdba08b6a427a6764f458c434b55",
+    "Skins/Embedded/Items/MessageBoxes/FirmwareUpdateAvailableMessageBox.qml": "a8d43ef5f05f5410fe50df6f6842fd4aa36e1acdbc95f3e1d66a6690db3e2306",
+    "Skins/Embedded/Items/MessageBoxes/ImproperDeviceEjectMessageBox.qml": "68e04c91163c4a4ef62e62e3d3dcfe39f052583ccd027404bf5d29a886a526f8",
+    "Skins/Embedded/Items/MessageBoxes/LowBatteryWarningMessageBox.qml": "debf77faee0b7b1f3a030215dd38291228166cd361d6ccfd0405fbfc1f50b809",
+    "Skins/Embedded/Items/MessageBoxes/MidiDevicesMissingDialog.qml": "3612e08350798a928c95e134d67193ea85d4f117201ffe42ae89675522051c7f",
+    "Skins/Embedded/Items/MessageBoxes/NewerVersionInformationDialog.qml": "e1f3ab3d6584c93170fe906296d8693207b7b166887ab6096f4637db8a13dfdb",
+    "Skins/Embedded/Items/MessageBoxes/OneLibraryMessageBox.qml": "b7cfef050cba7d70c6c78466c2e6ad5ec92c98afb391160d1c3f1054788136f1",
+    "Skins/Embedded/Items/MessageBoxes/RecordingPreventsPlaylistDeckMessageBox.qml": "73349ad131c50337ab5e8739fdde5acde55a5075baf1bda48ec82b08c1e47248",
+    "Skins/Embedded/Items/MessageBoxes/RejectedPlaylistBankMessageBox.qml": "123bc7ccf1da7134efdc5203d4a5030a9f62673d688551d52655e5d00b791f31",
+    "Skins/Embedded/Items/MessageBoxes/SamplerLoadErrorMessageBox.qml": "54673ed126927b233c93ae567b9824bae516af4953492331138be1001d6a8d4d",
+    "Skins/Embedded/Items/MessageBoxes/StreamingQualityMismatch.qml": "0bddd3ec448629b56fc8436ab5279ff7d8806007fcf3adc9ff5aaf80d21b2713",
+    "Skins/Embedded/Items/MessageBoxes/TimeSyncDialog.qml": "ded8a361270ff0b6f55dfc84a44575b274be9b4c53e7af447febd9f99f7796b8",
+    "Skins/Embedded/Items/MessageBoxes/TimeZoneErrorDialog.qml": "7dd235f312eceb5405392d93297cdfb2e29d5f956526288b73affffaad87961d",
+    "Skins/Embedded/Items/MessageBoxes/UnsupportedPlaylistBankMessageBox.qml": "b86e86327fc596d14334a9d6e1cea4b2084ca6745af9390e62edb79251f545f7",
+    "Skins/Embedded/Items/MessageBoxes/UnsupportedStorageDeviceDetectedMessageBox.qml": "e474c4f8eac301eecf0e65c2f60ddf2a903e385eb57319dab268425ad56a6833",
+    "Skins/Embedded/Items/NewFeaturePopup.qml": "ab81f3508a0b2f3f3ed0f259a3725953f5bfa1194713e2d8dfae75f16e8b69ff",
+    "Skins/Embedded/Items/Pads/PadModeSelectDialogue.qml": "9488b29183d62e46c186c24ba3f472c14a7a1645a64e1384545f9b2f636af08b",
+    "Skins/Embedded/Items/PausePlayingDeckHint.qml": "f92bec865e3c0a4a3f73d4fbe7995a330f72122fe24723565f542c0e805b8fb0",
+    "Skins/Embedded/Items/PowerLossIndicator.qml": "ee3c90375f0952db1f59f4ee2c39e1d97d83e1eac89f83eb956e431b46206b2d",
+    "Skins/Embedded/Items/PreferenceOverlay/PreferenceOverlay.qml": "8c62125e2d9f7aed971d3bd0c34e66a8fb3d15707b4daed8aaa093c2f951b58b",
+    "Skins/Embedded/Items/SplashScreenWithAcknowledgement.qml": "1a19caf5b16931fbcf4acd3a87f074576f9a06f298e5e1cabc8353acd309ead9",
+    "Skins/Embedded/Items/TrackEditors/CueEditor/Buttons/CueEditorCloseButton.qml": "b90083adaea7c88fb522b20dc1e2851a59e90d6d13e0f9bd3f63b584d4c62234",
+    "Skins/Embedded/Items/TrackEditors/CueEditor/Buttons/CueEditorResetButton.qml": "fdc4eb9446ed0c1831e7db53c42dc08c7fe73268d596c76de94df477c77029ce",
+    "Skins/Embedded/Items/TrackEditors/GridEditor/Buttons/GridEditorDoneButton.qml": "0637dc7dcdd6f0e6beaddfa1c65e6d6fb59de2e8d05efd47927d5c11cc8c387c",
+    "Skins/Embedded/Items/TrackEditors/GridEditor/Buttons/GridEditorResetButton.qml": "cde4d99635f505bae8939a4f67f04c690ce0b3adf1b939d78fcd77395deaadf3",
+    "Skins/Embedded/Items/TrackEditors/KeyEditor/Buttons/KeyEditorDoneButton.qml": "c693b5aa250bacc08028881156a98a63c8fdaae49faf24c1e3942d8b044fe992",
+    "Skins/Embedded/Items/TrackInfo.qml": "3d916e851734b878492e827ac4d0fa2012572b9a8eee19e3b90dbd2d59ccc953",
+    "Skins/Embedded/Views/ATDebug/ATDebugPanel.qml": "88329e32d88990513725b3d1f67406599ccad176f8b20f18b2f4227a1960eb38",
+    "Skins/Embedded/Views/Bluetooth/BluetoothDeviceInfoDialog.qml": "eedb5a40c6e13740bef19645ef40696322cdb27177051a6f28603c4606358afe",
+    "Skins/Embedded/Views/Bluetooth/BluetoothSelect.qml": "032fd84891d39e84b5750093d7d263206c32c471848966f60d50a9b797380779",
+    "Skins/Embedded/Views/BrowseView/BrowseView.qml": "be3c24fa7790495e0e0fa73e13ccad15ca101e4b97ee16685dc73c025b1095a4",
+    "Skins/Embedded/Views/BrowseView/Components/BreadcrumbView/AddedHint.qml": "19cd51bd628841060b01f04445620b69e13136f713ed290ff8dae4fb2a149384",
+    "Skins/Embedded/Views/BrowseView/Components/BreadcrumbView/BreadcrumbStackView.qml": "a8c3cd88f30b2b6cd68974f04adeed8664ee19a52486e01bf3856a92a6731ebc",
+    "Skins/Embedded/Views/BrowseView/Components/BreadcrumbView/BreadcrumbViewHeader.qml": "61a5ee5030a9c9aaa523691f049cb4f8d5e621e7791ce046b52cf1568295a46f",
+    "Skins/Embedded/Views/BrowseView/Components/BreadcrumbView/BreadcrumbViewListEntryDelegate.qml": "5007d9d60aaaea716ef52ea627237df6a95c5accf89ac9aa39020110ac3b805d",
+    "Skins/Embedded/Views/BrowseView/Components/Components/FetchMore.qml": "c1301cc9049178562f805dc7fd8431b3fa3503f9775c93c18b75f79c0da58339",
+    "Skins/Embedded/Views/BrowseView/Components/Components/SamplerLoadHint.qml": "75ec562e68eea08677b8f5f65a4df5ac8ad1d4f6445eec3303cc90a56ba67662",
+    "Skins/Embedded/Views/BrowseView/Components/Craylist.qml": "dd3043437a7a5438fbfa1f5ec2926b9da194f986ae45398bd72267d461bd8f3d",
+    "Skins/Embedded/Views/BrowseView/Components/Files.qml": "042355c4c73f8d82761954cd84fdaefef7065c26d30a81d65b9015488b3381a5",
+    "Skins/Embedded/Views/BrowseView/Components/Filters.qml": "d13de77bdbf66465f6f45089081827db1c531a9e8948760c96d2b0f0d8d001d4",
+    "Skins/Embedded/Views/BrowseView/Components/Historylist.qml": "66d6c82a684f141a1fc41caf85de111523df831f9c2a926bfa9b6aaf7c36631d",
+    "Skins/Embedded/Views/BrowseView/Components/RetryingHint.qml": "f263264dbb9a85d046da7b66edaf9501fcc41aefa354f222506df44bf23a6983",
+    "Skins/Embedded/Views/BrowseView/Components/Search.qml": "ec5b41bc70d9e39510b158639080677a3d571670928b792317b26fdcacc75bc2",
+    "Skins/Embedded/Views/BrowseView/Components/SearchMenuDialog.qml": "9960194e5baa53a461e57982196f8361369228854edbdb7bb94eea1d0322b09f",
+    "Skins/Embedded/Views/BrowseView/Components/SortMenu/SortMenuDialog.qml": "8728d1e242d493dacbb757874d62372552bd48d6de9d822249972b0e8b860290",
+    "Skins/Embedded/Views/BrowseView/Components/TrackList.qml": "7d3ad4df4e76511f1bc6aadc42157ab310cca00388252128aed9a4c1c3dc45c3",
+    "Skins/Embedded/Views/BrowseView/Components/UpdatingHint.qml": "cd02b57e7f86292f6d1c8c0d4fd44ce9485772bbac3dbae31c157b587ed84d57",
+    "Skins/Embedded/Views/BrowserSource/ConnectedSource.qml": "7fe503806ed0224a14bd057c394546df33bad5ba8379400e41a07a01f4b2b7d7",
+    "Skins/Embedded/Views/BrowserSource/SourceScreen.qml": "c5743a5084102ecf7cdf67dac789a5ac2c0df352e80956e4766a09d9f8b9f670",
+    "Skins/Embedded/Views/BrowserSource/SourceScreenHeader.qml": "6a4489f27d451ab4b19a6cb6a64fcc53cf314db879f56d24187a8fd6287aa4b8",
+    "Skins/Embedded/Views/Common/BeatGridEditView/BeatGridEditView.qml": "dbfebcb1feb4fdbaf09e64215a28aeaf946442cf59feb6c8694e16736f97411b",
+    "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/DecreaseBpm.qml": "5543ec96aba0f025386dd5ed7948288add75c12a1f15c89e11a7b4cbbb5297b2",
+    "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/DeleteAnchor.qml": "1d0f3c7670bea0b9e9328cd65e3a038a27f3f33d42a071df17fde2faeaa22ca3",
+    "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/DoubleTempo.qml": "c3f1cedb0aabe0421c2f1cc3670709015be846144f168fb5bbc4f646a05d341d",
+    "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/HalveTempo.qml": "767804a9d39c6f06a6725bb2d0bda8279aec3268d5d3b4955d43354f3a88a10e",
+    "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/IncreaseBpm.qml": "484fc61f50961e3565fb242d442bbdc6b6e3fad3e31061ebace062cb935900aa",
+    "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/InsertAnchor.qml": "1d1848fcbb5906b966668bf6d86e509ae91b4738ae6a25c83a149f1ac294c58c",
+    "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/Lock.qml": "09541fcf7f6d04d0713ad75e86ebf0635c26f2c82c111c7c5960306730798af2",
+    "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/Reset.qml": "9e4ca4752df3469abbc08fd5f3b723842ceafc1992da1a2082020bdc281d5e98",
+    "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/ShiftDownbeatLeft.qml": "c19110501c0d87eaa44e57624c1e2fce3de5558b417a973616af21045647e411",
+    "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/ShiftDownbeatRight.qml": "d68543e90bd13d7fbcf7137ba422a48400c556dea2438dfadbbe7e71db44e1d4",
+    "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/ShiftGridLeft.qml": "0ce65ed11ef5d94693d3011b2cd3bd626c108d040d3043f50f6c6314758c8cfd",
+    "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/ShiftGridRight.qml": "43ae0f629aba5d8bc87d3eca7d13814ed3fd895c46fb8bd1c86c25e341686b54",
+    "Skins/Embedded/Views/Common/CueEditView/CommonCueEditView.qml": "84eec236c4853a32659c64a56b03281174b80f8919fd4d71ac5097949f6644f4",
+    "Skins/Embedded/Views/Common/DeviceList/DeviceListEntry.qml": "3648c6978044a1157b37d8edcd66bad4878708abcae93993d1e86bcb3ab167d2",
+    "Skins/Embedded/Views/Common/GridEditView/CommonGridEditView.qml": "5853be256927e02435c80b1391d0d89b51718dd02fa7851005216845ff5559ab",
+    "Skins/Embedded/Views/Common/Sidebar/LegacySidebar.qml": "f8f6796d48795bba5257927fb3a50bc6ee1af7a181b7a0912713b3edca435f2d",
+    "Skins/Embedded/Views/Common/Waveform/Waveform.qml": "bd345537860d6ae5b1948fdbf9811eb8c9ec1991aa8e301770a404fccf59479b",
+    "Skins/Embedded/Views/Common/Waveform/WaveformLineInHint.qml": "3ac260cfd9093dcf16e89a969a8cdf59f2f2da2905ede5b7968c5ce7dd0b6a83",
+    "Skins/Embedded/Views/Common/WaveformOverview/WaveformOverview.qml": "d841207dd5d00688d7152cc0d021b3cd30daf4c54d19d287bb8af8c5578bb869",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/BeatGridEdit.qml": "efe7be1a1f721f843fc28dfac2cf6e3f3853707da9561726360a9427052bbd49",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/BluetoothVolume.qml": "268105e0e981080f52943bdbc4af6f0ae366eb645f02552aa61154ab8fb70041",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/CCContinue.qml": "b810566c697a51abf81cae18092c1d839b1d6ba691f2f3668e38ddb0cb21d81b",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/CCCrossfaderCurve.qml": "6f257144970554705ab08b5cdabffbc50041e49107ccc21d39ce15426f5de8e9",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/CCCrossfaderEnable.qml": "c1dc3cbbbc8a999e348f361cc5e9f4ba56ed9d61f5ec81e617671e2e23681c76",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/CCStopTime.qml": "e4fe5e9d8fc1bff69421c44f384eb2388df53ad600f4ee0305b4a706a4d27a64",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/ComputerMode.qml": "aeed5634a4ca4b0fefc3fddc5c9976eeb8da2f0e452761ebf4885712a111dce7",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/DayModeEnable.qml": "2634cc76458377ef29910cfaa44b33f4b51e8602db2272e20280c8002d17304e",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/ExternalSoftwareFx.qml": "12e89115648277def66b557ce5921109dab335c6c0229fc41baa382dc9f7a1cf",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/MixerMenuEnable.qml": "82d80dbafa34c3f7f54d36431bd3f615b028afa6ab1e88ae7c470085956d4427",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/PitchRange.qml": "a21d29210fead89fe76e5f7442575785317e619749f8b792fd0310f42feda4f1",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/Range/StringListTranslatorRangeSelector.qml": "e2a2a55fdd800dc6dc34965c1151e937f45e8a3d3fde57dd8d31fffe065aa061",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/RecordStatus.qml": "95ef84078251c149be7d66fe0ae76cbe30eb0b2e1ec3a5e8808fcdf8c69c0ee6",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/SamplerVolumeLevel.qml": "96548786f271e80a7f611d918824d7066560a449013cc6c31f3682da246a07fd",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/UberEntries/Entries/Record.qml": "b32f1971b7f8a45a0aa09f74750472f8ee8ca0624f3a0ca66192d4a5f28a4b60",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/UberEntries/Entries/SourceSelect.qml": "641970d0811995597a43fbf9c8e843e45f2e12b14ca54648542b489e8ec4771a",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/UberEntries/Entries/UberSoundSwitch.qml": "a2d4e40ba4902bb718e907a5775888a37f179d0915492a5821ed7b987b796cc1",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenterTab.qml": "d4c3fd60a25df1d6855922b0f84f646a42b08e63a87d292a21e811bbbe2649c9",
+    "Skins/Embedded/Views/ControlCenter/Tabs/LayoutManagerTab.qml": "4abd899c686a739f752939ffa0b9109921311e10c3227fa76eb3c2acb5bf556f",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/AboutTabContent.qml": "012e705d79197ac85eb5fa41e67d110b00a122d35c5ba5040d4d607c1a853337",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/AdvancedInfoTabContent.qml": "ac3f44276566634fade5130ec69d44e6617b4ca207c80098f0c99fca97b08edf",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/DebugTabContent.qml": "8d9363312941628f8afea5eb8879a406556bf929270b7d7738bbd040a28d3f73",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/AudioDropoutEntry.qml": "a73e7410cfb6d8d3b894f8b90c35beda9fdac5b53484c4dcdf49eb1d35d715c1",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/ColorPickerReset.qml": "9f4a4728afb9c36861689eafe7ade62d5f097e3d65dede46bf098effb18d71f8",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/Devices.qml": "6df3f489a0de4c238a69cd340883bd898ddc6355d24db7498c14a0942655ebef",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/FakeAcBatteryPower.qml": "6b196c3e0c895b6df011b490aa6bee39b0ba7f9a9f90d78a156cc491b493770e",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/FakeAcCharging.qml": "459c0f00d80456914d151e9c69e44fbe39d848dc71b0db1f40f488cd2eaa7b78",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/Network.qml": "3af29e540c4be0a1e7e1228ad2e830aef2e462e30e6a4814b5d5bd76e6c60218",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/PhotoAlbumEntry.qml": "9d3c6bce6c04917d47fe77e930842d2f321405025617a78a17efcd73a2235339",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/RecordingGain.qml": "c63797a2c5842a4a393be8609f0b3df23fc440284235fed428dea18e3a12fbbc",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/ResetAllocationsCounter.qml": "6886163cf85a84424c3269c5603c599af2bc9c030c30b7c101a32b833e4af530",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/ResetXRunCounter.qml": "9423eb03a183de8bb36352f93b3dc7d978cd1a6e8ebd50a13b162c332de27b6e",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/RestartNetwork.qml": "d57a85463c34b67f340995ef68e61b6a18b3149a00c3adf8736d7e52217d14b1",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/StartProductionTestApplication.qml": "b081b59785b3020ddeb9859b46eeb985f16f114765493eac25e95f729872c617",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/StartSystemTests.qml": "8915e0cb443ad6069984413fd06ae3d49ec194d3c7b714ef708bd8eed23df732",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/SystemDate.qml": "c368c4f7246720741e4fc442e7136a7ca102a0ebb9f116159ded4ce4e73e1e91",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/ThemeToggle.qml": "8bfb04701ea222b5f096347f4b0fc5a075d18c21d6dc9b849b19ada4a3d87f2c",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/ToggleRotation.qml": "7776b10402b4de5e1aa2eff3d4793f881ce0030b8c5c75ba32cc109bf502c58c",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/FeatureTabContent.qml": "db72e57b8c13ae76f6d83012c402671314460e65c2fe5fe2ae70b5e919eb9703",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/DeviceTabContent.qml": "89847e3765c0206f1918a5326ca082e26e8addc246bbb4354df592b592f3bca0",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/DisplayTabContent.qml": "b784f9ce63071291d12faadc94964b2b89272e4b2e0018b5fc807f76a134f02a",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/AbletonLinkDelayCompensation.qml": "3bd2061f29490a34d3eac0a953a0ce0469ce7f029b127756ad7a7bc0a0c0c19a",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Analytics.qml": "7daf794f42e5db3831832923a36018969adde23c90af0c8b7197a412028e3842",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/AuxEq.qml": "b8e26d00bdf0ad1d68d75bf5c9eff4e34d57811af68cf509f46fa81d9273d691",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/BPMFilterTolerance.qml": "231c636ddcaf0fcdbb7791b5b351e49242d6d6aa1857c541ac5177f16432f1fa",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/BPMRange.qml": "79f8be12c6565816011e5893ab69314d18edb518f3f1f007fae487865cdba80c",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Base/EqSection.qml": "8f14d2b6b81aecf6645edd8aa162e9a5ce816ca5afb2d5d66aef0bc9c0229b06",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/BrowseEncoderBehavior.qml": "cc0be739220b960d61be067ddac8036dbdcac4cbd133bd686e44496c6bab477b",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CensorBehavior.qml": "ce9eb19fad7c4c3dd176e09e3e774c73eb4efeab89a003dd16da343b452b3ea8",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ClockFormat.qml": "d9103fb99970021151ab61eec514b9a7342358b77698bf307e1f657bfa2a6459",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CloudServices.qml": "66f57da45b6305ee6a1bd20ea40c0a7b59f8100da1b471f91c5f26862ff218fd",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CollectionBrowseBehavior.qml": "f1e1ad29b45bf0d90a66c432f29770825a9e96267223b8b3b9d0776fde3ae119",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Continue.qml": "d0ea76112dc167ede6cbb79265abdfd70f1caaefbf5df6af3e73011af518a846",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CrossfaderCalibration.qml": "2158d8f89c0b31f1c46ff189e78e8d6e3da5441b0f9bc1cb2eb3790fcb3a0082",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CrossfaderCurve.qml": "85cbe653b440af16b6d0a88f53847b049d32472210a930d9bc011096956aa4e5",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CrossfaderEnable.qml": "9a358d191958c2a3e92174548c2fa67ca56de02787467508067e5a0350702883",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CueLoopQuantization.qml": "a7afaf3a4e059e60e57ca6ff6a59e093610423983aa09beca4d7136b32232aac",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CueSoloMode.qml": "b85db186fc371d76dacc8d51594b916c7d79a16f9c744bc4aea0a447adeeb510",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DJFxEnable.qml": "c8149422d46c4899e45ffdd51bb6e5513b7031d539f272af2a12c9c1674478dc",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DeckCount.qml": "67dfe72696d1c5d6485fbfc26087eb35be3a88f487ddf9c56b888c1810c44e1c",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DeckLayout.qml": "09c251bec00d977c4aaeeefdfa222379d7fbba3e249e69fd92e09e4e4c9f5b56",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DeckStyle.qml": "2fed2d60eab2501b6c5f7e02145a84c6c4c760de85f67e3dab90601a2e2fbb3d",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DeckSwap.qml": "4d8010ae9f44f1d82c4751004c80a819a7d67cf536121fd31cf4aefcefea333f",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DefaultBeatJump.qml": "336257ebbcbee6da05c4e96b987bae635b6218804f73829d059d62b22dffeb64",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DefaultLoopSize.qml": "f75092349df9f4bde7e0884b719f1ede7801381f1149606545a5c07272db16be",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DefaultSpeedRange.qml": "207503d83e2102da59e3d9b296dc2c492145aee1db53d450b3715863f0e74701",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DisplayAlbumArt.qml": "e295f79269d4e20e39ca8e7e960d2fd6edc3cd874aa01e85e50d0d76c787b0ed",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/EffectSelectBehavior.qml": "e7971024271f3287258178649d5221f4c479429b007e0d05369d02f326e33faf",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/EqType.qml": "f7e31fedae994aa56f2d4b6f2dbcc2cd4a25321a898389e16ea92b655dc86a9a",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/FactoryReset.qml": "46cadffb57ff22c4ab11beeb4fd68c77876883865cc2964be989583a76810911",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/FilterExtremeType.qml": "188bfff57a7ca859678efde9d4d607e4912dfc8559d794d8e86792bb2b2cb0c4",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/FilterResonance.qml": "ebe9412759292f9e177dc8f90d4b6f37a91c79ca6d155a4b15a02b8d4dc59ef5",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/GatherDebugInformation.qml": "41194ee8f31a2a9f91882d1cf6678cda46401c420e5f61d43766d8ca01021aa3",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/GeneralFxSettings.qml": "846eb7f7c02a4af35b548c4419ecd708b303a1b09d0542e954f7a2941140e9ef",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/HeadphoneGain.qml": "1251157d80c9538237221e431de936fc742f683d47e2402fe8344b8bdfce0592",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/HideTitleArtist.qml": "6b626162d23051dc3b397e0902f3a3744527d9677dc148bcc58dd4c1b6c6c138",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/HotCueCountdown.qml": "1e9bd90970b38f33fbe275002169f6e2b8fbe19553422b1165e7a4780be9dde8",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/IsoEqHighXover.qml": "996bf6de52e735618283a48af4b59929acb63281ee24970cc1074cc513365bbd",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/IsoEqLowXover.qml": "2464024e95d1fb757e8ccee1fc46123c5ce6c6793afc54a2c8283636bbd0035b",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/KeyAdjust.qml": "1422a78f90e8a2133ccfece47c62eb01a687ddb6c14cb6f01d9a55de7e3e80e1",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/KeyFilter.qml": "111786df72c179d736767613e6eabad43e1b9e2a443dbb06356570e477d3c7f8",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/KeyNotation.qml": "70b007b650c66dd57ff1ba4fbdc5eadf2a15f86e694a1c9d16d7356def04a605",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/KeySyncMode.qml": "c30c8522d98d11156149752f87d05e09377ea6e04457b0b49d0cb767b7b545b2",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/LayoutViewTab.qml": "224edb59e4f71e6b40ebec3aad6b791381aba59c5bd9542c0b3a33b43741d2db",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Legal.qml": "060584ae5834127fe83d5a919b1ee61b64f6ae35941b3c09d2a102e2dc8e8b2e",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/LightingServices.qml": "63b139390c82483ea72a9e1a6303329e444babd26be6a1ad413f9884074ed558",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/LinkBeatJumpLoopSize.qml": "a637f37c45bf9e84d6f310a6807d50bf639d57aa559d07907fdd8b46c450c9f9",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/LoadPreferencesDialog.qml": "62ba2ae2e5659874cc4adf144eb67b84d02a6bc9fdb903c8085d14c11864868b",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/LockPlayingDeck.qml": "c4946a3d2855c34c6ece765683f8083da6cd1b19c5cbbe3e21b72694821f3266",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MPCeLEDBloom.qml": "3b1f2d7613be9bb7be141246ffe13b835014f90cb9e018642513619fbd34a3f8",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MainFxSettings.qml": "19f0d39a4c16cc76a6edc4e50f0e5fea0f0456aad5ac300f5466f3e66092e6ce",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MaintainPlayState.qml": "c2799136d1c95143dd14e5e9adc14b664f8de38cbd66f90f0f5f5477626e427d",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MasterLimiter.qml": "e2bfbc5566818246c6a15dad235ad3c83b7ecea91b253d7c745cc6d525831c22",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Mic1Eq.qml": "6a00daa4690a9b395c48d61f1774ae594ea41244f74737914326a68e1670ecb7",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Mic2Eq.qml": "8aba98a998d7c0112a0750634c6522f6d087288a168b50d89db96435ec9e9b0c",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicAntiFeedback.qml": "05e5380168f933357102407b4987665945658b0c63765b394ea650d462a6e7a4",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicAttenuationCombined.qml": "183074d6628fa5209987820a898df98b7de4964d4bbeb82b6c48c5dccafdf379",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicAttenuationIndividual.qml": "7954b0dbca459de17754c78ec5d49ec8b694cd34721bc6df45fd0cd69c302f4d",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicAttenuationSoftware.qml": "eae0618a4fba53a76516fef4f053b4d61ddb2f9f608cc1bedf16c7251acdb5a5",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicFxAmount.qml": "427838aa4b83891666745ca142bee3b6947410efa5e4ba1cf3e6703b90bdbed5",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicFxSection.qml": "b9fdc10fc59fbbbd01b37a4ea8a324e061d435da3e93fe5199d040be7621be1a",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicFxSelectEffect.qml": "1b8c43541ae6cd697e4221b3a9769411883315578075dd000c9e688c84b3d3da",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicOtherSection.qml": "e039916c1f0457f145e6887389757838481e248f6be1125aa188e2cca1ae782c",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicTalkoverLevel.qml": "34dbbea1df0aca165f170658824290c8d1663d2ee9565b6c119e4d261a778192",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicTalkoverResume.qml": "d615834f4650c013b08a57a1b073ece58e1d5347e99cb7e34848fda32ded10a2",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicThreshold.qml": "5d0e168756b67f15b2833b7e03414e5c3ab7fa1f23b9e5dcaeb2ca90b5bc6d22",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicToBooth.qml": "3245847923bb3c857878d2775157b940158e74f5ae48a8cd871b1a4d1223593c",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicToHeadphones.qml": "9af01af0f480740a1e90ceb6d95f2b1de625bb0db7fa9a438f21188b1a5abdce",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicToZone.qml": "5c3940db739405612d0b4161fee4eae323b77346da27c536501b3b323e0cc304",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MirrorFxBanks.qml": "cf915fd6193d4b3de14ea0b943b2602799d7208d83aedf0fea8a08d75d0e0d83",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MotorizedPlatterStart.qml": "cb247be02404d604574676cbdb316f56be8254d5ea4da04eaf61eb177e341e47",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MotorizedPlatterTorque.qml": "1bf4df999032f18e2769b6aba6aabcc65cba38037ac477c57a4c0d33ee1846ed",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MoveCueToLoopIn.qml": "2af8b0974f78a4e5d15cc297064373c6e33ad069e1e04e240e161f444410dd2e",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/NeedleLock.qml": "27c71b75aa6cd86de551fa778bba0d1fece7904f22a93da7ca55c17a38e01652",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/NoiseSweepLevel.qml": "6b28c1fd57f6bbd1c46a2a83bf04fd13b5ae9405877a2e67c940692dc7430b49",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/NudgeSensitivity.qml": "50a978b2100ca103ec8191b0a642cc7673b004ba6cc95c6f488f7ccc54824517",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/OnAirMode.qml": "f67df045caafa1bbd0a244cdc688db648602e328c4676adf36fb3281abfdc85d",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/OtherUpdates.qml": "9d4ce1fd6265a692759aab8982c2c6b3b7744f4cd4371eb0c5e107a29b220d58",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/OutputEQ.qml": "bd738e47c190eb6c6eddaebeeafb07ac566f2c5b2b87de555880dbbc107f5c77",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PadLock.qml": "1531324cbc648dc74194f3c1c631f7e645d37a2d520ff70932a2dd91b3cb3486",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PadsViewEnable.qml": "8db204a74f9f9fb6913870ae9c23c3d011a3879c327e3ce5b8fda2d26e9150e5",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PausedHotCueBehaviour.qml": "5e8e476a5198965793c5c42deef9b8fe47e41f33592f254ec007e6c5428758ec",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PausedSavedLoopBehavior.qml": "708e2b027cfcf6ba5cb7157583bf544f6e6e6372903ffe792c11e210b2b11593",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PerformanceLibraryEnable.qml": "4bc3c073ac8ee2c0b384328298477dfd1b91420917362cfba0ed5bff7dec824a",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PerformanceViewEnable.qml": "8549cf9782440d2ff509e467ea26061f0d4d867b4e1407e8c3c1484feba6812e",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PitchBendBehavior.qml": "30c29ed52e8880d1d19677a3e2c19b91a20853d6c763dd80fa788c1bffd871d7",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PitchControlType.qml": "d618e0da2c4c364f30df8bb5efb6bd3df510779deb5e5328678ed21c9245d233",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PlatterCalibration.qml": "6691de2c2a4cab9dc893424d98f18502ad05d288f26c29a217ffbc0e758a503a",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PlayerNumber.qml": "77909643d17c61951060795c9da1481d834773d8a2924da540fb5b22c441353b",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PlayheadPosition.qml": "3232ff9bbd59d02a4fbfab366e0f70572b9b011f103216f3a47fe34f9714ba2c",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PlaylistCrossfadeTime.qml": "32af42ff47a30bdeadf9af99141e853a8ff282e5e243b47f206cf481eb42a880",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PrefsSavePreferences.qml": "7b765d9e0e9247291c8f6676533793aec3fd3b8cc549e4b164192f6b34dddb74",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PreviewVolume.qml": "f99aa0ee493538259ba7bf4c4baf2b6c9d85aad8a58c8ce562ba8c61ee84691f",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ProfileIndicators.qml": "52ab2f3fd297b02c78470a5f8bf90fcb889cd3ee1452cd82619716d1030b9d96",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ResetEffects.qml": "a38d6886986e6fb785b8a22ee8247104464be4c4ff2551b5dd7afdb899ebb080",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ResetPlayedTracks.qml": "30a0d54548051f6f8f4293ee3a770557b950fbb0e6cfa885444164c5dba0f681",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SamplerOutput.qml": "d62a2e2ffc5c81727dc6a15ed56c9ec509ea21a4aebc8a0c8a403a532959a482",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SavedLoopBehaviour.qml": "a7189f8d62bce6544f50066b77acd014ce466e5bc4aba39d6ef99798d3cf2059",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ScratchMode.qml": "89e6da629ba1a887a74a21a4f3a3681c0a74f9e78683fd325b2510b2b1481bf8",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ScreenBrightness.qml": "1cb2156b92b271b083f181057b459884084c0f6672fe82571061ef7bd5a95b5a",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ScreenBrightnessOnBattery.qml": "a1715c97fc38caac9168fd37282eaad2ccfe8342f457c6b9c52346e54a793a9c",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ScreensaverEntry.qml": "c56ac63dd9e08705ceaba2ab972eb672dadb399df3b2d0dcd86bbd5f7f1e27d1",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SendMicToSpeakers.qml": "20e347ec6b7a45135e5bc54492deacbb2f45a42faa3865fdce4c0df873c0997c",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ShowLayerB.qml": "1cd4b892d82815543f7c479fd24c60de32710e9b37e1ed5cbfd7ba87746f99a2",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SplitCueOutput.qml": "5a51a7d6774a866285413bb77331813e64ba19ef22b202fd2474e1bb6efef323",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/StemFxBehavior.qml": "8c5db5e3e38d0d016f0c72fc9cdf1410dfaeb6e03c91e6adff336879124a1d19",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/StemsList.qml": "ccdc5ca0a724abad5e5ad79c9f0bf6273c4c6d2622c700246413d5d786939df7",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/StopTime.qml": "5a82d39e9b4db28014349bae5b95ae0b198a899df619d6139f2e2f8e5c34e186",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SumToMono.qml": "580da2b725ac6fb4bbf61150b0db2d9a0cf7dbb3ce86807f7cebdeacf44eaa03",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SweepFxSettings.qml": "85df7f483fbb761f5b056d7994ad6fb78cdce6b55a86249b4f94c89a4d2f8cf7",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SyncButtonAction.qml": "bbbfee272997ab4fc0533619e78cdda201bf2ec66929132969433a16fa2cb5b8",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SyncIndicator.qml": "24ea3b886500e3ef8dbed30b37aff00bc068a59a7d8c092e819074cb2645518d",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SyncMode.qml": "c0c8469081ae62ca4898233f1e9b0e6e6b36c5d4ecd7d1f312a1df9a35972662",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Time.qml": "129ea953f503e7c1bf9d259ebdd8f887d158b08f439eeacafe3bdea35344ae9b",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TimeFormat.qml": "b77cce383b2e228be51c56786755032605d47dd5ba6ebaf313c2c115f6b7c5a3",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TimeZone.qml": "82b6d1b165f3ca7cfe5c5a12b5542068ec493a396d4bc8bdb1aa2240f9779d97",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TimeZoneAutoset.qml": "91d5529a0f84279a068f03cf00f3559d7e7a7e7ff3b4c1c87e0a30da13ef49d1",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Today.qml": "a7dd7db09b6616581aa4ef01f50593c5f5fb60875609cdeecb22d7a0a9c2ebff",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackEndWarning.qml": "326724273ce94b9568b45bd037147095523b0e3f1e7c483b3baa80af886fa055",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackOverviewStyle.qml": "d5ba5f3b68e59af243560f72d794319e218f22e6c80f65cf59743f04c7861bf6",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackPreview.qml": "a4d13fb62ee32eab5cf5560ed014c89170ea228ef286e261115a464dbe24f451",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackSpeed.qml": "770e268cdb8cd0c075e3db6b76d9cf48348a4436631fecaa0b7975c56f7fa7fb",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackStartPosition.qml": "a03896fabb11655397e633fb5f7cd5b86d80b55af567c75a1ce09f20a8b7b8d1",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackTitle.qml": "e518c7d1ed224d7cb5c9146f71e639216e524b83f5cc94fc22a767d17e4c98a9",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TransitionFxDisarm.qml": "e5228f80dbae036832851c1a4867bfc4bc8f67371ec50aa5f6369ea92844a2dc",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TransitionFxSection.qml": "dbb3dbe999afabde7875d470261513e5c8913c4b853e9ea732ddf7ff607323f2",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TransitionFxSelectEffect.qml": "0f99de3c7993d55d6322da383a82a39c648f47534e8a627f12b631486979f974",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TurntableMode.qml": "69741ac9e6edf8e1d9ad9bb7c3ae6f43d610e0127b83821b0d2edc9e88434240",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Update.qml": "bfc902a26449ca0d271fcc246e0ae306ec6c2a1ad5de253e0133f6600f90498e",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/UpdateFirmware.qml": "87d4bcd62300bc0c212ee9b623d6ca6e11adc174fdf2d8d09cbc216e17f0c64f",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/VUMeterMode.qml": "7c69991e23a547b3bc92a53eb7077f02179d3b3d79a711179ed6d5040ecb215d",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/WaveformCount.qml": "291d565adadeaec568269d5969c97406e8f2c9bdd35fac04d5e8cba0330d0114",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/WaveformOrientation.qml": "6c7a178792a2acf34824db4585502056c0eba34b31d63bdaffcc399d98ca5ae3",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/WaveformStyle.qml": "cd87628928b65d279e707b5f9efbb61dbba7bdf5fc409d26efff1baaa2dc3e90",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/XFaderCutInLeft.qml": "ba0f63df2388731aca6644fc5af6d8021958f425c13950bf1c851b5ca65fef0d",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/XFaderCutInRight.qml": "2a639b995269cb5bbaf5cf16d66b0525fa8e7ce8bbf02e31f2b12759176a47e3",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/private/ConsoleColorSelect.qml": "1ce7167a24d3f3e912a1ef8ef2663d83d85836862af57a2e41ad6353d492c6ae",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/private/DualLayerColorSelect.qml": "d29403298e50cbe70c6ded3ff3922ca26ab46dfdd01c359aaa36c3edafe678a1",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/private/PrefsColorWheelText.qml": "01243038975753209a471a7f8215219a16a556bb6cddfa201a875cd0525056e8",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/LibraryTabContent.qml": "7b9cdf7bc78acac787a9524cce399a093426b6cb8fcccdb4d7054327a4fbfcbc",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/MixerTabContent.qml": "2eaa8fbf9444b1f90ec874054d0eb348b57702b7e29ccca214dabc91977086eb",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/PlaybackTabContent.qml": "2ced93169b4d8a54b44158bd7b247f8e78bff27842e7997f22dd4ab258b3c84b",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/SafetyTabContent.qml": "3697fa06c41d3948971be8248596a0fb0ab75a1cc241b3ce54ba6d8b72cfb9ff",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/ServicesTabContent.qml": "0999d70758d1548fabebbd395270f0d87ca1951a28731ebde2da15cd0a55ac5e",
+    "Skins/Embedded/Views/DateTime/TimeZoneSelect.qml": "bc2cc298da68a08370d4757efaa1896f610f64a8aee9cd1edd610a56deef0e00",
+    "Skins/Embedded/Views/DeckInfos/Components/ViewSwitchButtons.qml": "e336aaed8c6f8322fcfc9ef0e7ec6b796717693903194f3f12def627529526e7",
+    "Skins/Embedded/Views/DriveSelect/CloudStorageSelect.qml": "c6519bc76fe12bea1b5bed605229ac8034cb8ec0f1692035eaa7806b3532c40e",
+    "Skins/Embedded/Views/EngineConnect/EngineConnect.qml": "452037df2353376d475a5eb59cd298031a52be882029147b3e9d615ccb1cc4fc",
+    "Skins/Embedded/Views/EngineConnect/Layer.qml": "908e3cbd5b5510bafda195a81c8d4067824bca87977df5ea7bdd3fd70a9f29f4",
+    "Skins/Embedded/Views/MainView/CompactBrowser/CompactBrowser.qml": "c260dcd00ec3cfb07972edf30a45b54b4337d624e567701e7f6a5539ae5c4c81",
+    "Skins/Embedded/Views/MainView/Components/AutoPlay.qml": "43d9e93dd6dda7f8e967158c710a157313294d7eb6245c9f044c068ddede4a59",
+    "Skins/Embedded/Views/MainView/Components/JP07SyncIndicator.qml": "d6f823380803831f5afd76b82f06c49d3605dd94ac271810f8c76de0df6f0821",
+    "Skins/Embedded/Views/MainView/Fx/DJFxSpinner.qml": "cd3fe2dff36a0847c477c9731bfe3b9bed6690060ce54699d4b3173cd398db27",
+    "Skins/Embedded/Views/MainView/Fx/SweepFxSelectCarousel.qml": "c7917e1ed91064bea025cdd574568113a7867efd6140ab35f1aeb2310719b832",
+    "Skins/Embedded/Views/MainView/Fx/TransitionFxSelectCarousel.qml": "9a09e09e4e0f949bf8234b8ff55e796811fc625e9b124114f3aaf86096faf18c",
+    "Skins/Embedded/Views/MainView/PlaylistDeckTracklist/ErrorOverlay.qml": "6df35e0587983cb5f48c6c2b0a09ccddc8b89b503f8a5328b786e37fe130a66a",
+    "Skins/Embedded/Views/MainView/PlaylistDeckTracklist/PlaylistDeckTracklist.qml": "c45cb0c68fc3d4d6a339f217df46d752e588e98de62a8014e2a32841a8bba4ff",
+    "Skins/Embedded/Views/Match/MatchSettingsDeckEntry.qml": "7ac7fe49098dbe522be09e03e665d6dbbbfd9aa74fa4fe968000938a74344a9f",
+    "Skins/Embedded/Views/Match/MatchSettingsFollowLeadEntry.qml": "9026940f08d299615ba5bbf05d17dbf919959432dd44724ddce4efdbcaab3574",
+    "Skins/Embedded/Views/Match/MatchSettingsHeader.qml": "d2a43062307f8192e21a3733e0c0d602965cfa707fb9771178df1d7027cefae8",
+    "Skins/Embedded/Views/MixerMenu/Items/AdvancedButton.qml": "3d6e543a8e6c65a2bcb5643921027ea7b57fd30618319dc992b3daea78071143",
+    "Skins/Embedded/Views/MixerMenu/MixerMenu.qml": "c5459c03e3b18c9e94216af83370d7164e47a8509c335ae11b631dd28042a635",
+    "Skins/Embedded/Views/MixerMenu/Pages/ChannelsPageItems/CrossfaderAssign.qml": "4f1bd18a39ab9f3710be5a36b748b0908b5cdd28d65121177a3bb16101469060",
+    "Skins/Embedded/Views/MixerMenu/Pages/ChannelsPageItems/FxAssign.qml": "b2305000ae9ed8dd0d774d7351966ec85cd666ec6ddab35a2b4a02a5bd6e7b5a",
+    "Skins/Embedded/Views/MixerMenu/Pages/ChannelsPageItems/InputSelect.qml": "23669738bc3026b1a870b80d3bc1f538bbedd7fd011f344ba7f2aac81ee40765",
+    "Skins/Embedded/Views/MixerMenu/Pages/CrossfaderPage/Items/FaderStartLeft.qml": "d3cef6ca0d78b554800308a4f5ea6f080bc87258625c280c3af628ba16e0492c",
+    "Skins/Embedded/Views/MixerMenu/Pages/CrossfaderPage/Items/FaderStartRight.qml": "76606bc6f18ddcafe9f954d5cae565d442c03bfc53d5e94968c023f80de105fe",
+    "Skins/Embedded/Views/MixerMenu/Pages/CrossfaderPage/Items/MixerMenuCrossfaderCurve.qml": "b80a5481fd3c452cbd744898631ee3e6ce939f5288d0e1218d7f99d203adbba3",
+    "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/MixerMenuMicAntiFeedback.qml": "abb57928135400954a791d2c5132be9d01886eba3605a922561cad5260af9fd0",
+    "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/MixerMenuMicFxAmount.qml": "6b3b4621ab8501884ff02febcf588ca2ca10068b70dcb7a53b2bee8f00c3271f",
+    "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/MixerMenuSendMicToSpeakers.qml": "867894173ab572e91f4f85cbea85199ca028aa252a67b8324e9f28dd0bbbcf3e",
+    "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/SendMicTo.qml": "9923c353f96ec45df79a7990c57b6f14df2b29d6840e6c239fb1ed6a18f25ec4",
+    "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/SendMicToBooth.qml": "03055ad7a4a24bc5bcee534ad84ad8da39a6edc43eda97e57bbe3cf089f9a1c1",
+    "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/SendMicToHeadphones.qml": "3054bbb5b11657fb23abe1c527f2daf4d7176c47e14ce4a982491accbe41ed64",
+    "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/SendMicToZone.qml": "caa614b5cad918263e480f2f8180aceb2a5a8547f29bc5513c63371082ec1f49",
+    "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Sections/MicrophoneGeneralSection.qml": "2a09542fb806cea08ef6bc386f7b9f405188153054b82c853398ea6e07fe7d4d",
+    "Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Items/MainVUMeter.qml": "b1c2e4f806ccd7a024c1002f08a682583d2b72d3a75b02706c665e29cc989c68",
+    "Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Items/MixerMenuOutputEQEntry.qml": "21d2cdc320b00f5fea86c0fd9b42ed6917965d57e6d72f8f7491909b7f71ba81",
+    "Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Items/OutputGain.qml": "e1605a6d3c3c7453b3f23ac397ede8828d72a1b7cf8c4bdc1861fa13f4ccc76c",
+    "Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Items/SendToZoneOut.qml": "f9dfe88d7a859c560f7d612e4cd7d1ba93513fde77dbc7b3fc5fcb7aa1ef70c2",
+    "Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Sections/OutputGeneralSection.qml": "8b7750e809ed88ef655a441f0f53c5e49ece0735da0766ebbd31de64170a80cc",
+    "Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Sections/RoutingSection.qml": "6babce3430b77a5365cada3b6beec8d806aeb3e6b46f1d20a56ced56991114d9",
+    "Skins/Embedded/Views/OnBoarding/OutOfBoxUpdateBuildNotAvailable.qml": "bc3395f34792be1dbcf7adf7a3beb088800154fa598553f87db328aaf60dff63",
+    "Skins/Embedded/Views/OnBoarding/OutOfBoxUpdateBuildVersionDownload.qml": "34af37810a83e92e454657d86ed006e730dafe5c4dece4184694296aade57990",
+    "Skins/Embedded/Views/OnBoarding/OutOfBoxUpdateProfileLogin.qml": "50797fa19c328a77dcb424c461733834256b97172162f4a61394689a8b450fd3",
+    "Skins/Embedded/Views/OnBoarding/OutOfBoxWelcome.qml": "a56ccd8176a71ee03423e1472dacc360feef2b922fd90f09133d58a3fe052dec",
+    "Skins/Embedded/Views/OutputEQ/OutputEQFooter.qml": "0e211708b94cf6ef7d7ffc92616ed5c8b716a1be7eee58ef8f51ebde764d3054",
+    "Skins/Embedded/Views/OutputEQ/OutputEQOverlay.qml": "c805f7997cfd5c05e390facc0cfa7774f9a76d12ef0f020d0e40052e471adbed",
+    "Skins/Embedded/Views/Preferences/Components/ColorWheelText.qml": "1bf4e84500e0c8e947c285d727ca103d030006b98847cf8ca5d141b5aaa0235f",
+    "Skins/Embedded/Views/Preferences/Components/JP07PlayerColorSelect.qml": "40c93417ba601c0b9696a9a36f7bc7c053ff497d1419ce8801e3b63337be7972",
+    "Skins/Embedded/Views/Preferences/Components/RebootToUpdateEntry.qml": "b0ef57f1a506690d33ba3a0c79d8026a8abdf89ab6a5dad1c221a24010280310",
+    "Skins/Embedded/Views/Preferences/Components/SavePreferences.qml": "36b21583db5fbb7d8844c5a8eb0bd80fd99964e8bfc86ff10c50472b008a9523",
+    "Skins/Embedded/Views/Preferences/Components/SoundSwitchEntry.qml": "98db11f856414edd49765c3fa5db23bd4e951dcc5b9b516b37c1ee552a102d3f",
+    "Skins/Embedded/Views/Profiles/NoInternetPanel.qml": "62f78c7f0bb59687f8b644c94c3875f7794f2a3edc35a11f002ca02b9a651bcf",
+    "Skins/Embedded/Views/Profiles/PairingInfoPanel.qml": "ce77f7d4956cd519bae900a55a42b977f9fa70cc3c11e366a81ea789c36f14fc",
+    "Skins/Embedded/Views/Profiles/ProfilesLoginHeader.qml": "43e5422a6d21cdd3157e94f77e307c8fc7fbaacbbe1f6fe073d20f92e3928981",
+    "Skins/Embedded/Views/Profiles/ProfilesPairingContent.qml": "bff05654af718a2efc36d0f89c9d6bd0739bf81569dac5f8984a5cfc0dbc7180",
+    "Skins/Embedded/Views/Profiles/ProfilesStreamingProviderPairingContent.qml": "91f3323fdb8259a83c6a39f394a9564df91cc101c629af89d45f308a71919f74",
+    "Skins/Embedded/Views/Profiles/ProfilesSuccessfulContent.qml": "85d9a3c05d62c97aa26296f5a76b04351f253d65b37266c67a2185222278aab3",
+    "Skins/Embedded/Views/Profiles/SearchingPanel.qml": "5f9bae1379c5c9a12be4d1f3e70b64e8a687eb2f1f909917606594d06c6dd2e6",
+    "Skins/Embedded/Views/RecordingView/RecDestinationSelect.qml": "33913f75f7e6016050fc4d93e690fb359eae0317f6a1921ab440f4f0a90e6d75",
+    "Skins/Embedded/Views/RecordingView/RecInterruptedDialog.qml": "9ec39a020d0eaa7cea532e082f0af23cc50b43f6384bc3d2b7f3a49f8ceee19e",
+    "Skins/Embedded/Views/RemoteDeckPicker/RemoteDeckPickerDeck.qml": "f68b7fbf9476108dfff032a9fc456eb343d552af0ac09974a13c6241ec2c5acf",
+    "Skins/Embedded/Views/SelectPlaylistDeckMenu/SelectPlaylistDeckInfoGrid.qml": "695c7292afeae3129972c3c1e2883bd2076af3c635f15e11094d8572e000a7f6",
+    "Skins/Embedded/Views/StatusBar/Buttons/CancelSearchButton.qml": "2d128dc4b23faabbd9a7ef6724ec7099e020bf3c945be4b98fa8c7165d9a8e14",
+    "Skins/Embedded/Views/StorageMode/StorageModeOverlay.qml": "27b9a3a08cc908a01cc854100dccf1c3b8935669238583baf67beef4512f3060",
+    "Skins/Embedded/Views/Streaming/CloudDialog.qml": "92568063f3234fc61a373ef826147e6eaa9fdaefea45db72575aefb2e0cd1a37",
+    "Skins/Embedded/Views/Streaming/CloudUtilityDialog.qml": "6cacecee87f8b304e7aa9a0de9a2ca12415b2ee9b3ecda9b6c4e11d6946e174f",
+    "Skins/Embedded/Views/Streaming/OfflineLibraryAuthorizationEntry.qml": "3b1e310e692bf52968e518dd5cccdabee8500856e2d6e9bc72ef7fd799d89e57",
+    "Skins/Embedded/Views/Streaming/OfflineLibraryManagementDialog.qml": "5f7c5cd7b3c22b47f5c7071922e55383662a244df6f4b5b2f0eb79aa74b84e6c",
+    "Skins/Embedded/Views/Streaming/Streaming.qml": "26fb5bd0fdfad33ed87f5345840f4b9bdcb4152386fc2eff8a0d24485161894b",
+    "Skins/Embedded/Views/Streaming/StreamingAcceptDenyDialog.qml": "2c62b599a85772c712e4d9991fc5595ee4de723c73eb7f815bdf96fccd54bf78",
+    "Skins/Embedded/Views/Streaming/StreamingConnectedAccountsDialog.qml": "a4b6dd1263089791e518f883239dc11967e9690269021f00acb73b6f72e07920",
+    "Skins/Embedded/Views/Streaming/StreamingDialog.qml": "c5cb4e6b4f1d5ef610ebcfab4d71aa037e58310a6ebcd449ca2d6e243f76422f",
+    "Skins/Embedded/Views/Streaming/StreamingFiles.qml": "336c4927c4f71c6dd99a6d242d3ac0c08dd358a946117d51fdb287f0c7183b84",
+    "Skins/Embedded/Views/Streaming/StreamingFilter.qml": "0d46c03ff532885e26ca20e864b8f7651131cabfe86455c2dbcbcaa613e8e043",
+    "Skins/Embedded/Views/Streaming/StreamingLoginDialog.qml": "4807c9f3ab086761e773fadf25f2b80d521884156bdfd07304661b068cc2b9e3",
+    "Skins/Embedded/Views/Streaming/StreamingNoSourceAvailableDialog.qml": "92b35842c1905004a084692173bc06c401ede01c856f99813302aa89ed13f59c",
+    "Skins/Embedded/Views/Streaming/StreamingPairingDialog.qml": "95c45d45bc0c0f76e0947660253fbd4774ba2e4dd8807c236b3a5ff919c3c001",
+    "Skins/Embedded/Views/Streaming/StreamingPlaylists.qml": "a3a35b4eb9995a1e9b64f65a5077067098f37f9d90bb912bb8002dab264a6c3f",
+    "Skins/Embedded/Views/Streaming/StreamingUtilityDialog.qml": "0450b79ac516a57d2650bb6768ca1b806150043fedec9c4a0d2b87cceedd17cd",
+    "Skins/Embedded/Views/TouchFx/TouchFxViewLowerBar.qml": "9c0ef05dbd630847d06668c04bc37bdc83d70136848c575428a85b7d46260a6f",
+    "Skins/Embedded/Views/WifiSelect/WifiInformationDialog.qml": "17314a74615d1ceb29be8c297ec6a1daa54b1bfdbbb6a5265480dee73bbb3d49",
+    "Skins/Embedded/Views/WifiSelect/WifiListEntry.qml": "05db213dbb9efb5b3c51625ac342932cb73be188bf8154a6301c7f52ca3e7235",
+    "Skins/Embedded/Views/WifiSelect/WifiLoginDialog.qml": "323094b1f4a9ae8840754ddd1cb5df9fe68a6bae87581f794ea56088ad46e3d0",
+    "Skins/Embedded/Views/WifiSelect/WifiLoginFailed.qml": "a7b5c6bfa9e659048a78f0b210f7b967a9acd92a03e436530b0de6e5139d5d24",
+    "Skins/Embedded/Views/WifiSelect/WifiSelectHeader.qml": "9ddbda6d47575fac7879c98f7cc615180df836e730b3cb5fc3d8d4ffecd9c425",
+    "Skins/EngineOS/UI/CompositeControls/CrossfaderCalibration/CrossfaderCalibrationView.qml": "5cebbe79bf88356ed91ec3c8d503609117ad72a7674878e5d9e0b817a38d28a6",
+    "Skins/EngineOS/UI/CompositeControls/Deck/MicroDeck.qml": "7339da49165de327b2c91b811b440293c473c8651ef288c9c8a19154b0ae07f8",
+    "Skins/EngineOS/UI/CompositeControls/MediaDeck/ComputerDeckInfo.qml": "4738fa5942e5a914fcb2f88489e2f0e5f0cf9ce1462613a54f3257ec321901a3",
+    "Skins/EngineOS/UI/Controls/IdCard.qml": "6e00814f89810d6defcdc382537a9404ea51467a79624877924ea026ee286642"
+  },
+  "outputSha256": {
+    "Skins/Embedded/Items/CreateCollectionButton/CreateCollectionButton.qml": "e60a4176eba15b4a0442ed61c10cfae54eee9300cbed897ca93a85105194f77b",
+    "Skins/Embedded/Items/EmbeddedTextInput/EmbeddedTextInputLayout.qml": "37448af0c3409e68434014c06b23a61338002133822810c3bc459c7bc7d1642b",
+    "Skins/Embedded/Items/KeyChangeBar/KeyChangeBar.qml": "25a11b0e75481c72d7cb2f1f05c3abb31d6b1ed88337d744f7f02b7c9a43dee8",
+    "Skins/Embedded/Items/MessageBoxes/ClearStemsQueueMessageBox.qml": "031b226bf20998affde5021fec951570fa15c6ff9f51ac1858be3685daf32729",
+    "Skins/Embedded/Items/MessageBoxes/ClearTrackListMessageBox.qml": "58fb803485901d4b2142bba328ab9cd44ab6b615affd38d734ef430daadbbdf2",
+    "Skins/Embedded/Items/MessageBoxes/DriveMigrationDialog.qml": "d3438092150989a4d422862b6dee905430511c2a50baa1281e38b24d6957173b",
+    "Skins/Embedded/Items/MessageBoxes/FeatureFlagMessageBox.qml": "5a6a692f716dc110db0a48d4bcd9ab249a1d9d045d3d31763d21844b3fd34752",
+    "Skins/Embedded/Items/MessageBoxes/FileLoadErrorMessageBox.qml": "eaeab886a8978c22222b4f1c1bbf89142879b5b9a1ee5555562e0b0480c67da1",
+    "Skins/Embedded/Items/MessageBoxes/FirmwareUpdateAvailableMessageBox.qml": "a545a05df0b5fa7edacbb21b887db74baa900b1987f0282a6dd6d5dd09aeb8e1",
+    "Skins/Embedded/Items/MessageBoxes/ImproperDeviceEjectMessageBox.qml": "934bca972044d00df556124015e64989f1a5215b0c5755d1f6a37debee8a37c5",
+    "Skins/Embedded/Items/MessageBoxes/LowBatteryWarningMessageBox.qml": "e944910829f80e45a9dfe72cba21ac0c33b14c2e0339f1b3e9ab8b93839cdeb2",
+    "Skins/Embedded/Items/MessageBoxes/MidiDevicesMissingDialog.qml": "ecbc038acca57f4035f66ac15ae44d60c27bd24fff58d80bc2f9b84d21c77c94",
+    "Skins/Embedded/Items/MessageBoxes/NewerVersionInformationDialog.qml": "3b604c10220f4727e59eb312204b36ae07bd2d072a3c5b339b723313da5b53a9",
+    "Skins/Embedded/Items/MessageBoxes/OneLibraryMessageBox.qml": "b3b82e8de940d63db9ea92675fd05d87a3ac3fe65a11686ca50d923c5459dfe7",
+    "Skins/Embedded/Items/MessageBoxes/RecordingPreventsPlaylistDeckMessageBox.qml": "6c1eb9bc413f506287684211f969de2183bec91ff5243d333cb1478d8c763945",
+    "Skins/Embedded/Items/MessageBoxes/RejectedPlaylistBankMessageBox.qml": "e41d5e3f6ca6f8cfbb2b2e6bf083fa0f5d8f46dccbcb6042aa84fb27fdd782aa",
+    "Skins/Embedded/Items/MessageBoxes/SamplerLoadErrorMessageBox.qml": "d065d2b8a6364a68a929e020b13e6fed3a16d5d171fa28ede721bc1753fc1822",
+    "Skins/Embedded/Items/MessageBoxes/StreamingQualityMismatch.qml": "a929e43ba38cc591600ca2773eb593ccee90f26f889b6855197c784e572e0d91",
+    "Skins/Embedded/Items/MessageBoxes/TimeSyncDialog.qml": "b0a472eef2bb05ae4f1e2a27b26bb152097040fca7d1f5bea4ab179bd2847724",
+    "Skins/Embedded/Items/MessageBoxes/TimeZoneErrorDialog.qml": "5bc65237fa8cd67c9b934f9dc2e88544eed8938190dc7a10bb21daa420111e14",
+    "Skins/Embedded/Items/MessageBoxes/UnsupportedPlaylistBankMessageBox.qml": "6193c3c7e621cdbdc25ed8c1404c282d4d6d7f8888257d3dcd5cb9462d74c871",
+    "Skins/Embedded/Items/MessageBoxes/UnsupportedStorageDeviceDetectedMessageBox.qml": "cc4415700dca5821ae4330d877aaf19c3726d421ae01392737725d6c7e17733d",
+    "Skins/Embedded/Items/NewFeaturePopup.qml": "6059d309a4ab84332ec12bb6a58adf01e8dd6b4f4ac2794f544919d8c984bb7f",
+    "Skins/Embedded/Items/Pads/PadModeSelectDialogue.qml": "ad1335da991c5d965a9f3c3984512a6acde2bd9e40d866077dcfb57a4defba03",
+    "Skins/Embedded/Items/PausePlayingDeckHint.qml": "63a76c984ab746e8cf479400db6318fa3c85f77b6b8e8aa09432f5d0490fc11f",
+    "Skins/Embedded/Items/PowerLossIndicator.qml": "f83b1a18243e349016cc776d84b55fd0f99c28d8ef9fdcdeb62eccdc1c4bdf09",
+    "Skins/Embedded/Items/PreferenceOverlay/PreferenceOverlay.qml": "525782abf573b8358a12341cb708e25111ee829262a16227b2d2c0bedb5377f8",
+    "Skins/Embedded/Items/SplashScreenWithAcknowledgement.qml": "23a18ae3903f15f1e6e5cfb719ee43ccf6ef03b7d86cce93dde1deccfb06cd81",
+    "Skins/Embedded/Items/TrackEditors/CueEditor/Buttons/CueEditorCloseButton.qml": "7aaa01ca9889c687c8ab5392dbb7cc9a852e87daf68398d351d0950e1f8cd53d",
+    "Skins/Embedded/Items/TrackEditors/CueEditor/Buttons/CueEditorResetButton.qml": "4c4d850b843448f0b277648e3240a4311e079ea206a5d50010efda6ca440ee77",
+    "Skins/Embedded/Items/TrackEditors/GridEditor/Buttons/GridEditorDoneButton.qml": "32a677c1f1915e95e0b0da4740fe3beff386106d176e2de448380c92210deafc",
+    "Skins/Embedded/Items/TrackEditors/GridEditor/Buttons/GridEditorResetButton.qml": "2fbc92c5a03302b1b8f9c3acce4f2aa0f36b377c36fa13b1e25b9586855a2a71",
+    "Skins/Embedded/Items/TrackEditors/KeyEditor/Buttons/KeyEditorDoneButton.qml": "62c7ab12de7b3a5117ca3b4d6912435003504d95b122b29afaaec3a44cdf8596",
+    "Skins/Embedded/Items/TrackInfo.qml": "5306b86f722e19228b08f7e9d3b7ace374f3991151988aa84a907ac095ff14c5",
+    "Skins/Embedded/Views/ATDebug/ATDebugPanel.qml": "a345ee22aef91714a0da8af15db21585a23c3ba8acda0ee57a2158cc9d5c4796",
+    "Skins/Embedded/Views/Bluetooth/BluetoothDeviceInfoDialog.qml": "814351dbd90bd21a0b8de630553d385e258d175b44b08c530748c345131615f3",
+    "Skins/Embedded/Views/Bluetooth/BluetoothSelect.qml": "d8455d8ad9b76d3ba6638c6df2721637db8323306623f104a973d6da5282f0bb",
+    "Skins/Embedded/Views/BrowseView/BrowseView.qml": "acb2ec000134752818f99a25c8d0c5fedca4f32ea598cfab985dcfda36b2f185",
+    "Skins/Embedded/Views/BrowseView/Components/BreadcrumbView/AddedHint.qml": "9c42747b7a02804041d79e6d64ee1af850e1482986944d1e3c9456a8810135c6",
+    "Skins/Embedded/Views/BrowseView/Components/BreadcrumbView/BreadcrumbStackView.qml": "7837df55af5a052e56d88d1dfa892dd554b23739ede633f580b8cc29fd9acc90",
+    "Skins/Embedded/Views/BrowseView/Components/BreadcrumbView/BreadcrumbViewHeader.qml": "e325ed82e15504e6879f4d450e9ad6eb8080a8a984c4aa2ff7959480fa3c5579",
+    "Skins/Embedded/Views/BrowseView/Components/BreadcrumbView/BreadcrumbViewListEntryDelegate.qml": "fa390454f17e3b72e75d4db301ad00c14c6d2bf3c30ec032f43d083555c7a595",
+    "Skins/Embedded/Views/BrowseView/Components/Components/FetchMore.qml": "43af79833be9e31a6d12519b7db4a7a219ba91f35f3bca221547c69c0ddc2a03",
+    "Skins/Embedded/Views/BrowseView/Components/Components/SamplerLoadHint.qml": "2d19afb7314a4fccaba168c9cc20fe32a211fb9423c8e4924e7f64dfaeb50d48",
+    "Skins/Embedded/Views/BrowseView/Components/Craylist.qml": "261b704a9b1becead6f5bf9f4112b5decb2805cfc08837a508d079638fb6f143",
+    "Skins/Embedded/Views/BrowseView/Components/Files.qml": "4db14575a199b80d4e02723f61b0b371816542f9af5b3a036afce0835d8f550f",
+    "Skins/Embedded/Views/BrowseView/Components/Filters.qml": "383fcc9f3dd68c603d2a04b99c800d668c9c5ae0f4555e19ee352593228ec4d6",
+    "Skins/Embedded/Views/BrowseView/Components/Historylist.qml": "8145c8b139f57d8839232476520a45c153e4d99cd07f905180f9ddd9f0641fb6",
+    "Skins/Embedded/Views/BrowseView/Components/RetryingHint.qml": "fbb725c3f0f7f8d62a65e8e5dbd3fc0b99e19d955e25a461f1f8b93f6fc894de",
+    "Skins/Embedded/Views/BrowseView/Components/Search.qml": "991286610e928b3780db1c5f32eac4681c944d8a73bf4ee0abde6ce25fa4e21e",
+    "Skins/Embedded/Views/BrowseView/Components/SearchMenuDialog.qml": "39281fe7d174ac959c17bf5f150d02a97fbafe9c18f84a665f3693ca9e834379",
+    "Skins/Embedded/Views/BrowseView/Components/SortMenu/SortMenuDialog.qml": "891630c3bb9a0edc15df08925a5f780db2a5a46dade2086993295d923a70c9b3",
+    "Skins/Embedded/Views/BrowseView/Components/TrackList.qml": "160b38c8bb6306386ed72983fd40488134d15f828bfed776562aa4114c586cf1",
+    "Skins/Embedded/Views/BrowseView/Components/UpdatingHint.qml": "82c589085a265445ec4270dbd264fb6c7085ff075731e9556214596c7fa5239b",
+    "Skins/Embedded/Views/BrowserSource/ConnectedSource.qml": "dc296957ce26c396a57259afcaa26f65251c9f2ed7dc80a5db1d527eccd68bc9",
+    "Skins/Embedded/Views/BrowserSource/SourceScreen.qml": "f61e15224572d621e120befeb7a966a1defc9f2caa28cf8093d9862d60051d71",
+    "Skins/Embedded/Views/BrowserSource/SourceScreenHeader.qml": "b7e72e2e07f2199cf2f92c1eb7c27ae55259ad8ddb31135cc16b17a6a276e176",
+    "Skins/Embedded/Views/Common/BeatGridEditView/BeatGridEditView.qml": "0ce644ddd4bac0eddd45e992d26ac9bdf048b080b8dcf9df0fdb5ae07b66535f",
+    "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/DecreaseBpm.qml": "3b60d5cc54a44be8d8092d030344d6e806f831911e23f5cf195cfa109d6e2050",
+    "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/DeleteAnchor.qml": "770129cb60ec6cf90d8a5fc4c2bcaefd7361405d3542c6da8cd4173603715ae7",
+    "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/DoubleTempo.qml": "e0897a3dc1ca67d436148b87bdf0e5f3f7e6518cef8ebb545dba7eef884307a7",
+    "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/HalveTempo.qml": "b1f3638e58ed47cbc3f8ca361b8a89186c70b2545c2dc690ebf87c84cf812f90",
+    "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/IncreaseBpm.qml": "a200d50f5a6be8876a8f97e7855ee8a286cb8ac8d165941c1fe017c1e3d81489",
+    "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/InsertAnchor.qml": "4476de06d76002557d270e6360d36485388346b556acbdd257b35e8e4854d354",
+    "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/Lock.qml": "607114e04f64593f37cfa7526aba590113d06709b4657010e14f8fbf15048230",
+    "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/Reset.qml": "dcbb779b4720773c2e46f39c5ef3b30290ceea464962718256e9f6f463eb7498",
+    "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/ShiftDownbeatLeft.qml": "038f9a3bc66ce383394d999cd750695cd48eee95993e8ceeac93054049b5e31d",
+    "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/ShiftDownbeatRight.qml": "5e0acb939d160e5728d5a57f8587d68729bdce2af5d2098c1458df99d1684522",
+    "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/ShiftGridLeft.qml": "659d7ebb8c4c48dcf59ae5902255c9eacc9906c053b25f77c239f15391a1315e",
+    "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/ShiftGridRight.qml": "d697edc6e8dffa4cd70b06c5d89828ad0a2cb48ccf076d33e81b7519d470427f",
+    "Skins/Embedded/Views/Common/CueEditView/CommonCueEditView.qml": "bf5fbfacba63b38356e00f25d5c8532e1f40ce87b91a0d4560deea83b4ad7c9a",
+    "Skins/Embedded/Views/Common/DeviceList/DeviceListEntry.qml": "d7112b22de14b726f596635cd7eb6772af2224b7490e5bc06f8110f6c436f17f",
+    "Skins/Embedded/Views/Common/GridEditView/CommonGridEditView.qml": "f09c34fda9c0f57348d9ebc2bd76a1412761356a962c5eb034d835fde458dbd0",
+    "Skins/Embedded/Views/Common/Sidebar/LegacySidebar.qml": "b22a7108866c8ad50f098b1f0f26d41189321094438e38802cf18c834503f526",
+    "Skins/Embedded/Views/Common/Waveform/Waveform.qml": "b8e44c9ca5fb95e99a55b85fb9ee837f94079dbafa51dd35385d77d21b0a07d2",
+    "Skins/Embedded/Views/Common/Waveform/WaveformLineInHint.qml": "21725b5053efcc9954cc2a9a2928cb08d626cba2f3855138494c71db63856208",
+    "Skins/Embedded/Views/Common/WaveformOverview/WaveformOverview.qml": "2d37fa85e9d156c365784ee017bd3dc9e3309da478da2989a55140553158ca9d",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/BeatGridEdit.qml": "e6e08f549e56976c19206dcb2096d80a9805676ff0fd0498e180b045998bdfd7",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/BluetoothVolume.qml": "2aebcb1ee85cd1d33bed8f21e227fd52898e2b4037eca544489b2b08bf718622",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/CCContinue.qml": "a3d22449ddb83868f2bf1f0d08d97cc6523267ef573463f0436184d4e6e5c042",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/CCCrossfaderCurve.qml": "8cdcd5275ba397b8495fc06360c31efb2d9b7b3da1c665e3ee8c9188f01395f1",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/CCCrossfaderEnable.qml": "e9e2ef36642827b55910ab07e85cc6e0bbcdd867126776f7513df564465c5504",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/CCStopTime.qml": "344624251112c1a1820614fff9266837d1f2f94551413f518e1cb38f582fc159",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/ComputerMode.qml": "1dd707e45edacee79a16c5db90efe53ab7d745693882cb5fd977cb7908ba3b0b",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/DayModeEnable.qml": "a420cfa4114a204ce0a1974b1bf51f7672f66b9fece46e91ff9feadb7cf33100",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/ExternalSoftwareFx.qml": "1aee24fe87f6fd131dafd6485aecb1037110f1211b736dd86e20ab0326655afc",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/MixerMenuEnable.qml": "ebc634206948b3bf5a08c6454e1e4d84ef68a3e8886257472273582c01d7cb67",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/PitchRange.qml": "1102c248da80bf4a51f35ff841a54d5c75c25b193730db9903ac4bc6d201ba17",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/Range/StringListTranslatorRangeSelector.qml": "6082518b5b56ca1ac77e0c1cab2c1f638b6769cc45940e34585814f97fcd7088",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/RecordStatus.qml": "9ad494a9fef13a7079e93db5097f40cd7e700fa1cbb17ff2836ebf023b992970",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/SamplerVolumeLevel.qml": "64bc36356c1a6fa6e4f99270ab830c6cb1551605b241eba96dd081e9e21f856e",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/UberEntries/Entries/Record.qml": "2e69d9d911e97ff680545e7bd4364b632c3616733fc4a11b57a1294dfd6601e7",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/UberEntries/Entries/SourceSelect.qml": "33b5eebe12ca93ed2fa0cea4a118bb4d7c93321b18fa2c3a3ec7d2a6a2a7abdb",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/UberEntries/Entries/UberSoundSwitch.qml": "1b692977bac0b844615a6f79353cf9f566d7e0f1198f4e177fbd9c2976a4da65",
+    "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenterTab.qml": "5bb7f6b96335781143b4b322a9ca8ccbb3939c1b5d5f5813fbcbe83408191d3b",
+    "Skins/Embedded/Views/ControlCenter/Tabs/LayoutManagerTab.qml": "821b86450b74ecb6c1ca47af72af35c6ce84cb6c7767f5616c6c9e8a63962754",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/AboutTabContent.qml": "4dc7cb5ac283e81972caf6ccb28583ae7176583e708f1a0da69c0e8e13f03d34",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/AdvancedInfoTabContent.qml": "d4f981b55cea84a38237f5ec48c22bcba988d62e2c2457fe0717082b5391ad90",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/DebugTabContent.qml": "ffa27ccfabc32c9bc7524f8895bef6ad8c0d55c5cc6864e9282568d155f044fb",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/AudioDropoutEntry.qml": "b53caad22b68e8964cccb290fbb82ade4855c2ef923fa900c9be4b4ed6a2b331",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/ColorPickerReset.qml": "4c9e24b21173afeff3ff049bd7890c27ff1722d323e1840e11d56b4c6ea9834a",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/Devices.qml": "f6397efc8c81f158e9c8ba431789adc8a2fad0d43803757e031667da1c03105d",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/FakeAcBatteryPower.qml": "1d036642c3cab84cc797c7ff329bde08ffe8d3dd98a0070c7e9c40d52a2b068a",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/FakeAcCharging.qml": "19e04103d0d5e4dfebbe74c6ee389fb9e8b09f4b6fcd3bf9d2aeef5e1df16cd0",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/Network.qml": "3a7f24f4c10bef14b20ee9f54a19c3c3f8a1c193c6ebf860e86dc7ffd0a28c54",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/PhotoAlbumEntry.qml": "092c0ddb4181f347aea25ae405571b4ba09c2ae9009bcf052b05fd4726d399c6",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/RecordingGain.qml": "e08be421e49764b735ce168783546d5c2f9c6e90d41fa64b8822662a71026675",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/ResetAllocationsCounter.qml": "0ffbf0eb5e237ad54deae1cffd3a90c7ab69bddd22e5ddaa1775f5af3420a1be",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/ResetXRunCounter.qml": "4f3215f32d4e5f3816fc77f38fab74c0f84e249c61de35f24e41270b8592c976",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/RestartNetwork.qml": "064924127c9a3cb17d9a823ff37c3bf062389d966f4b73dd0950a1d645f9e0f5",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/StartProductionTestApplication.qml": "367adf3a8aab06544283e653e5f51c88949e6245c912193540f57a98a1bd8ea2",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/StartSystemTests.qml": "d439b2ad588eaebb7d3556e2f4d2f10731f4b3ceb08f40915f3a2d17bbeaa88c",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/SystemDate.qml": "78ca818ac11c74597cd587d3f6c1bff4164c8e7c4c3328da2cd0a6f562ee9adc",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/ThemeToggle.qml": "3674127c43afa8c77d4a9b018b3969a57510f0c21918bd82a5522dc307ac3651",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/ToggleRotation.qml": "d2777ff5238e7e78c443b024e7fd7d9ff11c215652437ca5bf6a551cbc3e55cb",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/FeatureTabContent.qml": "1603ffcdaa6d6d2d3f74509700f093acd69c90f7962d5dbfac1ea71125c1e82e",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/DeviceTabContent.qml": "67e4a168a32121e8178652aeebf4257fb1656c898ba642e07f25383a2b051ce4",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/DisplayTabContent.qml": "9526095edba9b1c872073a5f2ceb11308e1b5e930b4a458e5f328d82f8e43761",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/AbletonLinkDelayCompensation.qml": "0686ce6f51ef1cc7550866791bff635b014d6100cc7ae303e510a35907fa0312",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Analytics.qml": "c06aa981c03246f480fd1da68c1df271194214b46a5e496486b7c73048f32f3c",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/AuxEq.qml": "c09165a1e85ea259d12634534c8782e012a9920e615cc2846ff11f3098662362",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/BPMFilterTolerance.qml": "af880c91ab970b4123e2909437602397a83f74c7827585b2963b4d8f2603cf27",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/BPMRange.qml": "366fc7c58c22832191f27f349e1313b21dc374a2262e6423f8257de19aee099a",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Base/EqSection.qml": "958d977fa8fb4ac6a5ae2007b78789184d226eb0423394eb60fde19ac65b2e56",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/BrowseEncoderBehavior.qml": "6879226fed05094970862c7d01a3ddbd9bd10cdbcce2b43a2a60162097ab7626",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CensorBehavior.qml": "1ca6e87cc597867a1be00c52332fb472d625aaa0088aec68f72369e708e87258",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ClockFormat.qml": "9858e5db007a4a65ea1e27f4090c69050fcf45b412dac79fbf61b1bdf92ef2b2",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CloudServices.qml": "c1b41f5aa884f1fa51f860ec5ae5525e37c3732c40e2eeba885afe52dd622a73",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CollectionBrowseBehavior.qml": "26eead0663146cae07f1d88e48587f87a0859cbd3452305a6e3b5d37d0ab66d2",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Continue.qml": "205757939e188e7046de14774b8e24592876a92ff9740826acc5ca12f5c5a927",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CrossfaderCalibration.qml": "85e6c79b491d52097028d6acf2b736a26184bfc9d9e55a80ca47241985051463",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CrossfaderCurve.qml": "9e9cf828cd88251163a42171427de712354e032cc2d8fc9313a040ad59190c40",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CrossfaderEnable.qml": "99a91a1c06f299fa7c70f51edfe2677c595a68b7d7f8303b3b5a69131acfff06",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CueLoopQuantization.qml": "fc6112542dbf08932ca599cc701f9d0b2fdfd1c22ac979949f1f798808d3efd2",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CueSoloMode.qml": "5da18cc2dd21b6b7a83f53c9eb0105ae33116ad2ff06b8e107cadafd34e0a400",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DJFxEnable.qml": "8c0e13d55cbdd2ec56e959a0a1b25e5335b855730a8243a15e2a04d89c6f9627",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DeckCount.qml": "8356b674875e4d3fe4c9f15166e528a5c4918e0c4707698e006690cf8cad9175",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DeckLayout.qml": "3e6b45a1a12cc20b98b5977414f10c750f8dddd2f5c4f3affdd2bc18b20000bc",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DeckStyle.qml": "eaf7f9f75f9f950152ae5b6f94f340756be659ad1148c9047f344457be4b47b0",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DeckSwap.qml": "9dd0ec7216f36bd7b276937f3bf7f6d29aa68819ca60d393ee0284da37081f4c",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DefaultBeatJump.qml": "e37381e8ca69a88381aa9849b1c50c2c549e24b93377d19ced36e96e52ffc5f2",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DefaultLoopSize.qml": "5b67573c1e0ab4664397b900a3b09d91fbbdcfd84fbefff85b7b81bddf4a41cb",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DefaultSpeedRange.qml": "fab5343425971954ec0c74af2ae4e0fce730a7cf42c8172d50ddc50af5ea7047",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DisplayAlbumArt.qml": "f4cc1f5d79849025903b8986f4d50188939ee50b4ac3c12ad87628e1c17830d2",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/EffectSelectBehavior.qml": "538fcd1cbd4692eb0ed1b172b62b92bad035a06e90482fda5ac8e89a3f37cfd4",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/EqType.qml": "bd50ae74541895d3bd2d95b081e03b3b3ba0a62f4c229914732dcdb1680c7d30",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/FactoryReset.qml": "fe0580c3bd805dead6f29d71734b6f51f135b7479adca8c33683049058a11b94",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/FilterExtremeType.qml": "340e130bd5962741d851cd4f94303fe05daa8978819962ea9d8b98d41ead8b0c",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/FilterResonance.qml": "e4e62e101327c017d9a22f7e92e391badcd687dc43b994871fd45be990b91422",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/GatherDebugInformation.qml": "8b2094730c97d3528a2422683b7c2bef4e097e1e548a85389bc3a6a6040ac249",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/GeneralFxSettings.qml": "9b3eb187dd4f2472a27f6e1605b6ac6904110bc1b9965403a0d1b263b11277b9",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/HeadphoneGain.qml": "70c4aecb8a8094bf737d747aa42cd043ad66ec5d60378781c250a5900836ed8f",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/HideTitleArtist.qml": "877f24ae1fa117d8eed075461af311c34134428a4c8011a94216df635e4abebf",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/HotCueCountdown.qml": "17bac08687e979fb10e6941dd68c5f861e4bfef9268d40e9c774116126c4e792",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/IsoEqHighXover.qml": "e93fe0218805db03f4768d6e7485d8cb291e872c2b7d852622d38f1b41e1347f",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/IsoEqLowXover.qml": "e2ea47881f8ea722631d4e1ac33fda5cf0226328f765d50a6105f15155ae8022",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/KeyAdjust.qml": "e72141518882bee336f04b08c6340bbf0ba6a1b321764c59d04cb302325d9a66",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/KeyFilter.qml": "726f0c8a7253faefb9b80af24548e801d7ef33cf71a2a6a949e4e8236c8e4f50",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/KeyNotation.qml": "4320e3be99aef1711e5345a669056b44f02c9166e4137a8d919a9fbea0b31341",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/KeySyncMode.qml": "f8c524c9c4db7a4c6808eee571c74d6240dc441df716269521799070ca56acb6",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/LayoutViewTab.qml": "2224e5cbf4ba3ebe613baa6db4d351f89840de79d82600707974a8eaf2562843",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Legal.qml": "f820b42b57375bc298158e1516536304d25541c39b691e2d038df7d14c8f01ac",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/LightingServices.qml": "a87ed2425a9e35d8e5d57f9dd380bc1935785c34ae38bffcd01ed92e5aae4036",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/LinkBeatJumpLoopSize.qml": "fc58c68dfb01eef3c188f689b35bbc00e15378f2717f982b38c2f587185d39ee",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/LoadPreferencesDialog.qml": "c38fe13416a5dc16dc0b1518480ad69b70baac60d17c40b8f6607b191a629d4c",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/LockPlayingDeck.qml": "bfbaff25440ae8bd078979def2d78ee467c75eedcc04bb7d834abf9a7eec9c5a",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MPCeLEDBloom.qml": "9beee94acfa429d026d3be2cf5aa0a795eefc92e94c5a3b11e1d2cf870281087",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MainFxSettings.qml": "a0fbc07498054c84a98239f7ab7e7b93053144abd6b3373602d57ca76c71e5da",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MaintainPlayState.qml": "e9b3a8436c11e4183f19bc53d58a0f8c917a63b7242e48dd0250f5a1fea5e59e",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MasterLimiter.qml": "8b32802389e204813fc260f043ee335546e7a0ab351dfb178fddb6826d0f4d8e",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Mic1Eq.qml": "ee315bf9e0cf92b9a706262e82ac27b22970bd8667ae5673e1d8f3213e8dd5a0",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Mic2Eq.qml": "db2ebf4a8e698fe2d5668f8f9835710c420930f5ce13be365d5a6d15a320a8ba",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicAntiFeedback.qml": "14844e2f61992b41a46ff081a5eb62ee8e21c6ab232fff9c3722f6476139a1d8",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicAttenuationCombined.qml": "d66568f0fe28f7e815e79166d2fccffd22a24e0c7bf5879353d6d4939093ced5",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicAttenuationIndividual.qml": "9a783c491f2d9499d16aff68cce78ab08ef98f0389651d85d751a8ebbd730f23",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicAttenuationSoftware.qml": "049453a811d60228d18004bc7fc393890595bfe5dede63dfa9e6607ec09910e0",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicFxAmount.qml": "b9f85fb1c556082036cfe9c1af1edc6648f0a15713b962fbe58e960d01343994",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicFxSection.qml": "7e8ecb7a0eb55ca10058e032b80a9448aef2b1f11c9ac8096cf256ecf30195d8",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicFxSelectEffect.qml": "5b408e3124385e9aab390935634ac6cf622474bd9d5d40f89e230be0a0fef942",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicOtherSection.qml": "1f0788ea9e111486f42bb8f71e442dd31b8ad65d23d48da7de0658a66bc8670f",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicTalkoverLevel.qml": "a8d3982346ec62078ce84e2ca16b471e3fbcd2a1a856fa4e87e7178a781a60bb",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicTalkoverResume.qml": "401f258cc609b1e733ad61c67c019d1065adc50b8ed5441d6ffa16e72335daa3",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicThreshold.qml": "70e9285f557a90b20775ee1f0fcd1d91b2bfb3726bf96ab150a422db1de772be",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicToBooth.qml": "7a61a8288227d2953d1a2d8f2a7693d1914aa0828816ddb07a0226f2ee35ef0b",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicToHeadphones.qml": "69da3e462b8a8602291e1473dbc328cf7bd01297eb62099909737b382a17c3dc",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicToZone.qml": "fcec990df7849c1cb724fde36cca9abf32db58ba2dbfb775070aab4bb897cb28",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MirrorFxBanks.qml": "7b70df6ed9ad7fd597c5aea617a21191183503ca3d97deed4eb3a4182d3818b2",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MotorizedPlatterStart.qml": "0b0f1d48a2d90e2ca701d50e674c51cfd4a89e6e35ed739394577150da4e7bc0",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MotorizedPlatterTorque.qml": "6887597030bf1d5e165f5795ea644616a20b917ffe1a4d4f026b72c3c47140e6",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MoveCueToLoopIn.qml": "82bdc18bdb8c3ee8d460a0c0bf0be52a10ca893cb12a769588b06e2a0db9d688",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/NeedleLock.qml": "cafe4e8780325e47252eec9aff87d306f93c087740df14c2b8a4055cd3ef98f8",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/NoiseSweepLevel.qml": "90703b733d1fc312ff64ed9834458c51b474e0994e20cb97ab24b5099d8f500b",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/NudgeSensitivity.qml": "32c87f271e5ce0a5f203fcc20ac0b284f4074a4ca050a820374f00338284b8ad",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/OnAirMode.qml": "c50a4d11eb70cbd60eea89c4720f7bbdc8cae48f2f0557670607700ac9c26944",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/OtherUpdates.qml": "a9072bbd00db02f43496bab5a834062cba3553256983191a795c3b3fba195f4d",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/OutputEQ.qml": "9c62687e08edaa0ad420e09c50d74195102c74106452ec2aa0ae3caf9f925c7c",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PadLock.qml": "fdf69e9f88b02d70c5bbc995c30cd4f5620438592c827f32f9412817d01da7bd",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PadsViewEnable.qml": "634c413374d370b9723ea24bab1d19c486a2c73b7ecc11b3e007f765827dd57e",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PausedHotCueBehaviour.qml": "6f0687c72a0a1a5c0ee47620270f8f51fca0a0ba7d7b4f90dc45c7384e1ae6b3",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PausedSavedLoopBehavior.qml": "4cd4d8f2fa3d71be5e712fe26af35f23778940067b6463da6712b7f0415a72c3",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PerformanceLibraryEnable.qml": "3aa713f89b02b801bf093fc52d20cb2f4ceeb4b3ee75ec507917e0ddef50c958",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PerformanceViewEnable.qml": "c053e95821b9bf133f4eb00df800efc8ebc3972cfd269a9780691b80e9c71b4d",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PitchBendBehavior.qml": "c66594aa38b2096e40d4d4eb9628afe4842081d8360db01ab391f9a7f04e5a0a",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PitchControlType.qml": "ec6bafb31e54f2f72fc1d92bb0bb2dd2296aa52102386ccf5f5025eb80e7b950",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PlatterCalibration.qml": "3c6a9401298cca7c0ad71dcc4a89252c50f7edc5d270bbf838403d45d4084273",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PlayerNumber.qml": "64bc63f0340e26ac502893f32116b98cb4473ee345104b173d07fa38c92eb7eb",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PlayheadPosition.qml": "55e6418166917450e4d308115a0ab6db7b8acac07f6cbcf592ebd389c9e7abf6",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PlaylistCrossfadeTime.qml": "9d2e39c0c3aa4ada6dcf5b1dc6a0cf5102c5dfd8ec9985e30fe27aeb12c5b1ba",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PrefsSavePreferences.qml": "686244c73cc2be9c8af235a68d45063b6e435abd711f5f0df90acd20faec8c96",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PreviewVolume.qml": "a3c52b9a2ab2477d47c96feaf383144e93b6d0165a154a0a6a47d69136719318",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ProfileIndicators.qml": "6621afcb145e9189bfa9599df015315d8d73f4054c468a7a0dfb491513a441b9",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ResetEffects.qml": "a14e4dbd87492d93714e623faf19d1a74e20f3c2c099a84b8e23dc543f589022",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ResetPlayedTracks.qml": "a459f6e40120e571062d675ca2a00a55459838e47bc4483619c0b496599b0d92",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SamplerOutput.qml": "523fdf88b01dea0f5a8b45401823451d617e2abf0c8e2d58787eca44851927c7",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SavedLoopBehaviour.qml": "1ae17956bc85736d759f722a3d5f5b03d4fde63ecb365b0a249bb3554ecbfb1a",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ScratchMode.qml": "0f0e67b6798502893ea88d253c5135eef040590f5ef3bd61831a769b27b74c01",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ScreenBrightness.qml": "1b4553115279c6543bbb355cd67ecd2e9b3ac36a1c41ed2b7ff7760f3deb106b",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ScreenBrightnessOnBattery.qml": "04e773d103ec795e6d7c72528653b4e8485a0212a7c643be526ee423d13fc283",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ScreensaverEntry.qml": "56905116645efdcc2474e28542ffdef0a36b1a498c7c04ae1e9482f0c49e6e02",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SendMicToSpeakers.qml": "62e81cccc26cc9fd3e76d2e758bc36987d70cf2be45bd5e87d34ec8ac43268cc",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ShowLayerB.qml": "3e36144f8d5ff18d06d7353b211b8e3f17fe65ad012820e13b6a9afdd30dadee",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SplitCueOutput.qml": "dcc131cd6a7363d36a0e41b931291fce83bf7ddf8acee72a9f19e3a54e672e31",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/StemFxBehavior.qml": "6c9bd494207c156fb0547dcbeb45c19e95759b922ece6d98644a364efd6d60a5",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/StemsList.qml": "72c6896f06f954e1f05a9bafb773b049345bd3c73b3072e1625e44bd0f48b3b7",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/StopTime.qml": "c32ee237825d3e44f3acdb65ce320971380301b7ccd753a6b11169db1399b889",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SumToMono.qml": "41c149ed75aa3595b59925bf1e0772df86d996c1bfa8c931c243197db120c0fc",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SweepFxSettings.qml": "1da4828494283a132bccbcdc810242e4b0994981c76a59e8f2f410375afb3d05",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SyncButtonAction.qml": "e6dac65bcc7600e935908a462b7a0d8bd9a0840ac0c582b50fc043ac9aefb296",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SyncIndicator.qml": "e720ebaedf49251d1b6d0a15c5dca21a81865a5edf265c504140e6f2685f5d7a",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SyncMode.qml": "423f9684ab59d63f9c6abc6d13f7fd445160ccc8bc9566c78b6a0517895fdc60",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Time.qml": "918b8821c9bd0418bcb12828bae1af8e40a2ddaf492bffb2d943ff388750a9c2",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TimeFormat.qml": "208801623af0c07ecef93350436ce8be338ba1d4afcce52de42516035e1fda3a",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TimeZone.qml": "a9ac84abfae40925f183a7f1b6399474d83cf85b4bfbea9b20cf1620f48ba85f",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TimeZoneAutoset.qml": "3753a28b6e5c0e941b5c9fe9e6281feab0b61606446721233dfe2fa8bed7aaa5",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Today.qml": "8bb58ad90ba4caeb0ce0f1bac698d6d3263943d3b0c5315d86032a87517da35b",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackEndWarning.qml": "8e8dec1be5358a4646258cbbc0f2c752982df9fe121e723951d0bac4fc639ac2",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackOverviewStyle.qml": "b590466b95e9c2fcebbae297e4459a853be60aa1ec38cb8cfe5d77e51670e957",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackPreview.qml": "3658b3e8c4f5deac96ee5adc1f99e2e14006c53d761aee5b2b675ca10e190fe1",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackSpeed.qml": "53fc51b6cb6847a1eedd4242a20ca6a1c6440ede0760286d965a1ef80c2e97f7",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackStartPosition.qml": "f4dfaf4c2dc87a699a4e989f23c1ba9a2ab8fea01e93509ec02c0a450a097fb4",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackTitle.qml": "00a673b4544be7489833995d9d5333be2b7da1b0bae3dc930761792b244577ea",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TransitionFxDisarm.qml": "94e3532c3f8fe4e3d7555cdf1f3d34e2d1b6cdbef6fca7941cb2ee8e82da7f10",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TransitionFxSection.qml": "8e38555c82e11b47f1709d2e54b3b6577515356aa067767f3b2bfb10b81733a0",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TransitionFxSelectEffect.qml": "4f3ca4a1c2441c2384e0f7d7b527f4ac944fcf5c220c07410a3faed1e14abca4",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TurntableMode.qml": "f756f69f16de5353c1d8d4d0ca5f44623c3c63b568521702609fa4e17495bcc2",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Update.qml": "357299800e4a22b31de48a2dee40e56b2888a4a2a689662281ffce7d31872186",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/UpdateFirmware.qml": "fdaf890218731665331dd64deeb3e97f569cb32c303d383a8fa050d8d348c9a5",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/VUMeterMode.qml": "f6882ee74757b286ad5750d9e085fca7a057f08f8600ced0528bdcf7ff08c0a2",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/WaveformCount.qml": "c1215d53d2a1df56f763990cc6af3fc7f6802ac5e66b0dd23433c9efc771ad18",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/WaveformOrientation.qml": "fbf1208ddf2a4f049ad2193ac9a6c2d8cf221b1d00ec7269be7dfc9dbb60a174",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/WaveformStyle.qml": "8f087342d1ed5acbe69894f35bcced555a618d1d38455ed510e37dcbe2757fd1",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/XFaderCutInLeft.qml": "baa1162c8af5ca42f5b5e92c89e18c7fbe17e25fd6b22885498ce2fd3e36b5b4",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/XFaderCutInRight.qml": "ba315c3917be30422706ce4fc7cbfe8cf5479a288459696063ed469a736e909d",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/private/ConsoleColorSelect.qml": "a53e86d7980f37f2718345dc38e52e5fd41d302aca6e54cb44a84a7261924033",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/private/DualLayerColorSelect.qml": "1de486fb74c857e4d05265a7b2cd031ecad37f209fd432ac77d7ff233737c996",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/private/PrefsColorWheelText.qml": "d7173bb73143fb22f99a5aec016514f9bdec03aaf6de1e4075aea35f8243634e",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/LibraryTabContent.qml": "e73f990ddd2b96cae4304f4f6efb2cd7bb53eb62a69165f33b863bf913417b3d",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/MixerTabContent.qml": "b5a5c86995472efd672576c9094f1ff3783313b96f0577ed691f02558d08d44e",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/PlaybackTabContent.qml": "6dbceda0e5697c4547018b130e3d04f83fdbffa68ac06e8491bffc61d8c99856",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/SafetyTabContent.qml": "3eff7fa702c3a6ca3f0392e1856efa21d121e5d2a513cf2b5b92b78528845b7d",
+    "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/ServicesTabContent.qml": "eb7d15e0e69ea0ae420a6d4a593340e400c1669428f29930546775df69629a61",
+    "Skins/Embedded/Views/DateTime/TimeZoneSelect.qml": "02f453984889e2c27600fa19bf333b5ccce942a83acad38fa1fb3bc1f85cf9f5",
+    "Skins/Embedded/Views/DeckInfos/Components/ViewSwitchButtons.qml": "b93ba55e7d724cf35c8144d9f64bf34822026cac8772fabc176d910d53a07ff9",
+    "Skins/Embedded/Views/DriveSelect/CloudStorageSelect.qml": "f104dcb8294f31ef7804050980c2887ea8c59522ee7c177465db11a16c4d7345",
+    "Skins/Embedded/Views/EngineConnect/EngineConnect.qml": "328d2e423db01cfe7264723548a24eb769c54fd579bdf03f306c3d377d5aed8e",
+    "Skins/Embedded/Views/EngineConnect/Layer.qml": "e61a670683d4afb29888ed4f3cc121fae54a81b797960776ea3dc22cfcd1b76d",
+    "Skins/Embedded/Views/MainView/CompactBrowser/CompactBrowser.qml": "51398129d70d7c593b3fb6b5e14c45fc78efe41c3aaa9259191bc3332e43f8ac",
+    "Skins/Embedded/Views/MainView/Components/AutoPlay.qml": "c5dc80f6ef23f8f6dd41504a599f56c4127e18d8957c86e20caf3c0aa5e4b8fe",
+    "Skins/Embedded/Views/MainView/Components/JP07SyncIndicator.qml": "c5bb090bb35b991a44770adfab07baff619dd3dc205c89fb4f3c959489b29b91",
+    "Skins/Embedded/Views/MainView/Fx/DJFxSpinner.qml": "a56923992bceb2ad46f4582caaf5c6ffd0541472d40c746d46bd5182a332d08e",
+    "Skins/Embedded/Views/MainView/Fx/SweepFxSelectCarousel.qml": "ff4153cc0707bb4b31afe21b61f42e33297f8b94d4f58b0ae82b06b5cc3677da",
+    "Skins/Embedded/Views/MainView/Fx/TransitionFxSelectCarousel.qml": "92b77a40d2c6e49eebc29618937c8244df019fa878a7215618eecd3489f96c65",
+    "Skins/Embedded/Views/MainView/PlaylistDeckTracklist/ErrorOverlay.qml": "83c37432c401b41793290edb4683ad747745ece057596b8dfaf9c7a9c7b0981f",
+    "Skins/Embedded/Views/MainView/PlaylistDeckTracklist/PlaylistDeckTracklist.qml": "e76e1cf80ff5c6676f9740c6b20de9937da28fa6d4fdc5d99f2b31cdf5027919",
+    "Skins/Embedded/Views/Match/MatchSettingsDeckEntry.qml": "9d1c8b7843710adc833d941e407b34e39ad99e610e8af583f741f1ce3e9219a9",
+    "Skins/Embedded/Views/Match/MatchSettingsFollowLeadEntry.qml": "4b42777a782e313fe140ad864c1531a313ba6ccab1c5df0cc3e656a1ca641099",
+    "Skins/Embedded/Views/Match/MatchSettingsHeader.qml": "150f7b36bc7989cd486b9f687a9d51006c95ce0f086d66f91db4a61be2b84e93",
+    "Skins/Embedded/Views/MixerMenu/Items/AdvancedButton.qml": "b3013a58a79a1118e89f881fbd7a174a3ade39657753d1b1920be580401cfacf",
+    "Skins/Embedded/Views/MixerMenu/MixerMenu.qml": "42df626fe6f820656096c775097b34f603cb0057bc486cb58ad11ec90f57eee8",
+    "Skins/Embedded/Views/MixerMenu/Pages/ChannelsPageItems/CrossfaderAssign.qml": "585cd71de1e99a1cc921f3c939afa57fbaa5ea8a6ac3df0e866b8a77cd395c79",
+    "Skins/Embedded/Views/MixerMenu/Pages/ChannelsPageItems/FxAssign.qml": "1cb9082f7265c2215e7880498c5882d90f2aea8517d3f5a77ef49353045e2828",
+    "Skins/Embedded/Views/MixerMenu/Pages/ChannelsPageItems/InputSelect.qml": "8ab84b961cf566a7bef21dc88fabbb5383642833ced89c3cb5352a06fcd075f5",
+    "Skins/Embedded/Views/MixerMenu/Pages/CrossfaderPage/Items/FaderStartLeft.qml": "215d9e0307763dbeac7f1ec81111cd66d2298f6a682e721f172d0775077c80bf",
+    "Skins/Embedded/Views/MixerMenu/Pages/CrossfaderPage/Items/FaderStartRight.qml": "11c7a29b5b43702b41d2a31ec777bd9a81a60cc01fc25abc051cae1f8688732a",
+    "Skins/Embedded/Views/MixerMenu/Pages/CrossfaderPage/Items/MixerMenuCrossfaderCurve.qml": "31f78efbfcf0eab89b57aafb97139013fe76c8248133330a2aefa81d65cffdb0",
+    "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/MixerMenuMicAntiFeedback.qml": "99a027f675a1846c5b0090f6524e629f6b1486211ef0348f32061770d37c0d3e",
+    "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/MixerMenuMicFxAmount.qml": "0814ba16df3c53c8fb5960926daefc2b62a2af91e0366015658f37dec4905a3a",
+    "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/MixerMenuSendMicToSpeakers.qml": "92e92e2c1ce2bd1402f72e0cf5ffb5c000c6f87a282bb83388d98cf393995610",
+    "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/SendMicTo.qml": "c09e67cc52a5bac9da9bf3a1109b20ba50103b3233ae0cbb97a7085d99518f37",
+    "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/SendMicToBooth.qml": "70f804bb72620ce894a778b9dcc8eee7225e3e590a7d6bcac9afc793502d73ac",
+    "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/SendMicToHeadphones.qml": "47690e8a2b6903101bf1c15a5ca3aaae3b3bc274eb6e6f7aa13c85d9b0923ed0",
+    "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/SendMicToZone.qml": "916c5f18d5a15972e8aa1c63eb4e34c378e013a7b6edc25ee9dcfcc83c7d8980",
+    "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Sections/MicrophoneGeneralSection.qml": "72b88d95bfdfc65c7ed41a202cce8f6ffd610f28bf549c2abaa56be1c6ac9cc3",
+    "Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Items/MainVUMeter.qml": "16c30cd0fbc2cf6d79cadd2caf7abc4934a21dd1e03b21d43458b4d37251a67e",
+    "Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Items/MixerMenuOutputEQEntry.qml": "2f7e98a65f97c55c2d97d687a891bcc773afffa924b341ddf2e00a0e02fffae6",
+    "Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Items/OutputGain.qml": "707f8bd0c333eadf6c9e2fc3b2c2851c101aa750a06c42c9a7affa07d58ec88c",
+    "Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Items/SendToZoneOut.qml": "55e7b101ae94fbdd590214374e57b3ac3dc42d6abab0e1926a36c3f7321233b4",
+    "Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Sections/OutputGeneralSection.qml": "9f8d67b4cc95d35b73adcb8cc6987bb8796aad27d8f261be4c52701b5dcceba2",
+    "Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Sections/RoutingSection.qml": "51aabe37425d1beba5be61f97c808307b275344fbaa1a78ff19093e7cc8792a5",
+    "Skins/Embedded/Views/OnBoarding/OutOfBoxUpdateBuildNotAvailable.qml": "825231d78b99477b06507d7fc9c0898bd720aaae2bec960fb658a08a17c19c33",
+    "Skins/Embedded/Views/OnBoarding/OutOfBoxUpdateBuildVersionDownload.qml": "51dfc020ef4fd1f4c42e1e6059172b76150bfa3b7b9a4d30260fc4bd0625294e",
+    "Skins/Embedded/Views/OnBoarding/OutOfBoxUpdateProfileLogin.qml": "48ccb7497f818181a6c31364eff160c8dae70f18c273d67213ee6353a5177789",
+    "Skins/Embedded/Views/OnBoarding/OutOfBoxWelcome.qml": "84d27af7563b94b2f3108c0c44b38d486b4fc2f76fba241980b54f04a294d0a7",
+    "Skins/Embedded/Views/OutputEQ/OutputEQFooter.qml": "dd1224f351876f2faf7261c63189c28a5a137d2da3d8bc80017904f3dc50016c",
+    "Skins/Embedded/Views/OutputEQ/OutputEQOverlay.qml": "64d5179e256470c45c73528b3956abcf8b4c88096ebd5b62830be411f5e4ff9e",
+    "Skins/Embedded/Views/Preferences/Components/ColorWheelText.qml": "a4542771cc1797e2262eb1b95239dce07c805f1cca2e4087f04177c26b0bcb2f",
+    "Skins/Embedded/Views/Preferences/Components/JP07PlayerColorSelect.qml": "783319726d4619a126c44a22aaa4c1bceeedc6412d2aa5b2718704a4e0b5d747",
+    "Skins/Embedded/Views/Preferences/Components/RebootToUpdateEntry.qml": "95b9f4db6aaabe334f085ff91196ea73623635f3180e5b27cba7f391e4dcef9c",
+    "Skins/Embedded/Views/Preferences/Components/SavePreferences.qml": "8e3c8570353fbcdb30b148d3d73bd23abcec020d0094a1959c178a2cbcc31640",
+    "Skins/Embedded/Views/Preferences/Components/SoundSwitchEntry.qml": "9c97ab2c1faf059747cc394ad2ff9bbea1c5e986034968082fd750444b9b783a",
+    "Skins/Embedded/Views/Profiles/NoInternetPanel.qml": "4827d8e3540ad705d2ba14dabe6d20541fcae15cc072be3db2302c94cdcf3c55",
+    "Skins/Embedded/Views/Profiles/PairingInfoPanel.qml": "8ec9bd462b2da122cf757976e17a88bcf77302c23831faf725a364acf364eb7e",
+    "Skins/Embedded/Views/Profiles/ProfilesLoginHeader.qml": "517ce821e942ff795be7ce5d7ae655171ba90fab198e28008a12d6935b414969",
+    "Skins/Embedded/Views/Profiles/ProfilesPairingContent.qml": "c00ee39e6ab352641abe42a4f774cd8ab9e9e11e525ee34c14efc59d154ca4a1",
+    "Skins/Embedded/Views/Profiles/ProfilesStreamingProviderPairingContent.qml": "30279fe24c74983acd1586a4d4e82b5310c42fb070a8f8a77d01b91597e2cd26",
+    "Skins/Embedded/Views/Profiles/ProfilesSuccessfulContent.qml": "aa9004ea3f1515378df53f17cc88b6bdcaf2af71961e02098e53e2aed7723e4c",
+    "Skins/Embedded/Views/Profiles/SearchingPanel.qml": "00f34e13b77151addce3a8258261a5d3f4e0a403819398bdc92ad8aba7eafffe",
+    "Skins/Embedded/Views/RecordingView/RecDestinationSelect.qml": "1b7655cf7d920ef7973b160c0abde05979b4e6dc8ff7a2f8e19ccd8a9fc38c77",
+    "Skins/Embedded/Views/RecordingView/RecInterruptedDialog.qml": "a07fdec601724d929760196bbaad39ed29713660690df8e40a6d7b3995157df7",
+    "Skins/Embedded/Views/RemoteDeckPicker/RemoteDeckPickerDeck.qml": "ab14281843e42f7829303d18a3bc40c613271ac7418aff0c47801c512b94fa4d",
+    "Skins/Embedded/Views/SelectPlaylistDeckMenu/SelectPlaylistDeckInfoGrid.qml": "a5f12ee45e6ae6a5e262c285e7319d90b2cf85afc8434651f9f823f8bbb51a62",
+    "Skins/Embedded/Views/StatusBar/Buttons/CancelSearchButton.qml": "0da1ace6c426efcd87e5f3bbc194d389ed3f4423392fc954dc386e827a0d3475",
+    "Skins/Embedded/Views/StorageMode/StorageModeOverlay.qml": "b652de52e673e3012dafbcf0c96aa89683a611e61736d68f7ac30dc42ae75e56",
+    "Skins/Embedded/Views/Streaming/CloudDialog.qml": "33c59db4617c134a39982d0854ac8cd7700828089429cf837ded4ad828eebdc6",
+    "Skins/Embedded/Views/Streaming/CloudUtilityDialog.qml": "2e6709939cd2ba2b194ae4a734fca8a0648a6489dcb1f5401a2e938dffcf5f5a",
+    "Skins/Embedded/Views/Streaming/OfflineLibraryAuthorizationEntry.qml": "5cc27de981335c392cd7514ab82a35ee87e0d0b84c7fa6ac1b01a48bfa5f4bcb",
+    "Skins/Embedded/Views/Streaming/OfflineLibraryManagementDialog.qml": "4c64fafb5318e35ffe6b9e97ad622749abfa42a279b4c6470e6437f9fe2ecce5",
+    "Skins/Embedded/Views/Streaming/Streaming.qml": "be36b7b6c59292b1cf4c1e46f78c1c2822891c2171114b46ba6813767feb6a08",
+    "Skins/Embedded/Views/Streaming/StreamingAcceptDenyDialog.qml": "e1ab64ba2bca9abddcebf13db7da3b9af54fd07b7666814781c4866cfcfc3141",
+    "Skins/Embedded/Views/Streaming/StreamingConnectedAccountsDialog.qml": "bb3e5e554f212712aae34be0a5de076c10e102bb1767a44e09f130a19bc7b72b",
+    "Skins/Embedded/Views/Streaming/StreamingDialog.qml": "4b0a8604c93975d9a6b6630272b221d8e2368fa91ae815a1b7ecb9dcf579db55",
+    "Skins/Embedded/Views/Streaming/StreamingFiles.qml": "aa761e3951370251099970d7ae69027e7032ecc5c62990e7e8594247c7a84d8b",
+    "Skins/Embedded/Views/Streaming/StreamingFilter.qml": "17ee83e2869e52199a1480daabbcd5ef1ddea6f5006ff1cafd41d0f4cd371da2",
+    "Skins/Embedded/Views/Streaming/StreamingLoginDialog.qml": "c5193f8d2df21ddc22fcf808bf0a80d7b1de67edcfd4dd6b2970c03b5b552ba0",
+    "Skins/Embedded/Views/Streaming/StreamingNoSourceAvailableDialog.qml": "e412045eda511cf3107477f695210fecac064e375a84cab5878d59d74865a09d",
+    "Skins/Embedded/Views/Streaming/StreamingPairingDialog.qml": "e37b9888d829f2fd5b88d48a95c7c67c01dbeff4377db14662effbb477553f8c",
+    "Skins/Embedded/Views/Streaming/StreamingPlaylists.qml": "b6c61e41a7c3644cf691643feed08fc541c21f3810ccd39ae9b1fe5eee96f6ed",
+    "Skins/Embedded/Views/Streaming/StreamingUtilityDialog.qml": "d35909330763d70a106ce2fb1b223a3c9fcd04c616eb1b90e0e2cfc4606c3a59",
+    "Skins/Embedded/Views/TouchFx/TouchFxViewLowerBar.qml": "67fb85544e9e37b73733a3bc36546f6f51944746bda49389155b628569afe732",
+    "Skins/Embedded/Views/WifiSelect/WifiInformationDialog.qml": "333adbc4378e61e94883ce3a922030e29a53e87b5220a6cb4e96325d702cc671",
+    "Skins/Embedded/Views/WifiSelect/WifiListEntry.qml": "64a9d4e62b565a02db8e3fd4c9d93bc9c51fcba667017153d90b39e1bb6d053e",
+    "Skins/Embedded/Views/WifiSelect/WifiLoginDialog.qml": "87ba23599afb2e76d9556bc756a75962193baa9c6c7f82224a00b15e976d8f40",
+    "Skins/Embedded/Views/WifiSelect/WifiLoginFailed.qml": "3e87cd7ae359c5e88682667e1ba1c432024f3826f5781c689a7c501f14c85bc0",
+    "Skins/Embedded/Views/WifiSelect/WifiSelectHeader.qml": "3491ef5b96965026dfd574970044667d2478286cbfb4ea17ef550e6f8ff50f5b",
+    "Skins/EngineOS/UI/CompositeControls/CrossfaderCalibration/CrossfaderCalibrationView.qml": "a0db6052f04a29aa31b6ff7dad8b3d76b1357fe93ace0e883cc76ef83c8543bc",
+    "Skins/EngineOS/UI/CompositeControls/Deck/MicroDeck.qml": "e4cbcce6c3416571246df72c6ccba692de001bb7253629842e74761e756dc258",
+    "Skins/EngineOS/UI/CompositeControls/MediaDeck/ComputerDeckInfo.qml": "fcafd3f62cd124c5d2721a734c756aedd68d79fcd850962e76980fef65b6cd9e",
+    "Skins/EngineOS/UI/Controls/IdCard.qml": "3d893cf6d312d2ec8c9e5e8934b05559650a636c4d8fc6edaa3d797e7e0376e2"
+  },
+  "largeResource": {
+    "path": "Skins/Embedded/EmbeddedMain.qml",
+    "sourceSha256": "33ea5def08b1fe8d7a2a01632db6c34c86f851d76715fe883daa5cde3ae86bbb",
+    "outputSha256": "c33db980c8701be21ce99459836f482c3ed59f561ccca5b991c6ac63702c27a7"
+  },
+  "changedFiles": [
+    {
+      "path": "Skins/Embedded/EmbeddedMain.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/CreateCollectionButton/CreateCollectionButton.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/EmbeddedTextInput/EmbeddedTextInputLayout.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/KeyChangeBar/KeyChangeBar.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/MessageBoxes/ClearStemsQueueMessageBox.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/MessageBoxes/ClearTrackListMessageBox.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/MessageBoxes/DriveMigrationDialog.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/MessageBoxes/FeatureFlagMessageBox.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/MessageBoxes/FileLoadErrorMessageBox.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/MessageBoxes/FirmwareUpdateAvailableMessageBox.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/MessageBoxes/ImproperDeviceEjectMessageBox.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/MessageBoxes/LowBatteryWarningMessageBox.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/MessageBoxes/MidiDevicesMissingDialog.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/MessageBoxes/NewerVersionInformationDialog.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/MessageBoxes/OneLibraryMessageBox.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/MessageBoxes/RecordingPreventsPlaylistDeckMessageBox.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/MessageBoxes/RejectedPlaylistBankMessageBox.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/MessageBoxes/SamplerLoadErrorMessageBox.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/MessageBoxes/StreamingQualityMismatch.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/MessageBoxes/TimeSyncDialog.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/MessageBoxes/TimeZoneErrorDialog.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/MessageBoxes/UnsupportedPlaylistBankMessageBox.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/MessageBoxes/UnsupportedStorageDeviceDetectedMessageBox.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/NewFeaturePopup.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/Pads/PadModeSelectDialogue.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/PausePlayingDeckHint.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/PowerLossIndicator.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/PreferenceOverlay/PreferenceOverlay.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/SplashScreenWithAcknowledgement.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/TrackEditors/CueEditor/Buttons/CueEditorCloseButton.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/TrackEditors/CueEditor/Buttons/CueEditorResetButton.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/TrackEditors/GridEditor/Buttons/GridEditorDoneButton.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/TrackEditors/GridEditor/Buttons/GridEditorResetButton.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/TrackEditors/KeyEditor/Buttons/KeyEditorDoneButton.qml"
+    },
+    {
+      "path": "Skins/Embedded/Items/TrackInfo.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ATDebug/ATDebugPanel.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Bluetooth/BluetoothDeviceInfoDialog.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Bluetooth/BluetoothSelect.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/BrowseView/BrowseView.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/BrowseView/Components/BreadcrumbView/AddedHint.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/BrowseView/Components/BreadcrumbView/BreadcrumbStackView.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/BrowseView/Components/BreadcrumbView/BreadcrumbViewHeader.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/BrowseView/Components/BreadcrumbView/BreadcrumbViewListEntryDelegate.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/BrowseView/Components/Components/FetchMore.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/BrowseView/Components/Components/SamplerLoadHint.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/BrowseView/Components/Craylist.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/BrowseView/Components/Files.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/BrowseView/Components/Filters.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/BrowseView/Components/Historylist.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/BrowseView/Components/RetryingHint.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/BrowseView/Components/Search.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/BrowseView/Components/SearchMenuDialog.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/BrowseView/Components/SortMenu/SortMenuDialog.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/BrowseView/Components/TrackList.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/BrowseView/Components/UpdatingHint.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/BrowserSource/ConnectedSource.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/BrowserSource/SourceScreen.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/BrowserSource/SourceScreenHeader.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Common/BeatGridEditView/BeatGridEditView.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/DecreaseBpm.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/DeleteAnchor.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/DoubleTempo.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/HalveTempo.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/IncreaseBpm.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/InsertAnchor.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/Lock.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/Reset.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/ShiftDownbeatLeft.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/ShiftDownbeatRight.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/ShiftGridLeft.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Common/BeatGridEditView/Items/Buttons/Editor/ShiftGridRight.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Common/CueEditView/CommonCueEditView.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Common/DeviceList/DeviceListEntry.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Common/GridEditView/CommonGridEditView.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Common/Sidebar/LegacySidebar.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Common/Waveform/Waveform.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Common/Waveform/WaveformLineInHint.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Common/WaveformOverview/WaveformOverview.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/BeatGridEdit.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/BluetoothVolume.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/CCContinue.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/CCCrossfaderCurve.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/CCCrossfaderEnable.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/CCStopTime.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/ComputerMode.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/DayModeEnable.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/ExternalSoftwareFx.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/MixerMenuEnable.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/PitchRange.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/Range/StringListTranslatorRangeSelector.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/RecordStatus.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/Entries/SamplerVolumeLevel.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/UberEntries/Entries/Record.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/UberEntries/Entries/SourceSelect.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenter/UberEntries/Entries/UberSoundSwitch.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/ControlCenterTab.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/LayoutManagerTab.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/AboutTabContent.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/AdvancedInfoTabContent.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/DebugTabContent.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/AudioDropoutEntry.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/ColorPickerReset.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/Devices.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/FakeAcBatteryPower.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/FakeAcCharging.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/Network.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/PhotoAlbumEntry.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/RecordingGain.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/ResetAllocationsCounter.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/ResetXRunCounter.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/RestartNetwork.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/StartProductionTestApplication.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/StartSystemTests.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/SystemDate.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/ThemeToggle.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/Entries/ToggleRotation.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Advanced/FeatureTabContent.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/DeviceTabContent.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/DisplayTabContent.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/AbletonLinkDelayCompensation.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Analytics.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/AuxEq.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/BPMFilterTolerance.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/BPMRange.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Base/EqSection.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/BrowseEncoderBehavior.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CensorBehavior.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ClockFormat.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CloudServices.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CollectionBrowseBehavior.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Continue.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CrossfaderCalibration.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CrossfaderCurve.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CrossfaderEnable.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CueLoopQuantization.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/CueSoloMode.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DJFxEnable.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DeckCount.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DeckLayout.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DeckStyle.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DeckSwap.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DefaultBeatJump.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DefaultLoopSize.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DefaultSpeedRange.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/DisplayAlbumArt.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/EffectSelectBehavior.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/EqType.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/FactoryReset.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/FilterExtremeType.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/FilterResonance.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/GatherDebugInformation.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/GeneralFxSettings.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/HeadphoneGain.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/HideTitleArtist.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/HotCueCountdown.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/IsoEqHighXover.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/IsoEqLowXover.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/KeyAdjust.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/KeyFilter.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/KeyNotation.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/KeySyncMode.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/LayoutViewTab.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Legal.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/LightingServices.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/LinkBeatJumpLoopSize.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/LoadPreferencesDialog.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/LockPlayingDeck.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MPCeLEDBloom.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MainFxSettings.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MaintainPlayState.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MasterLimiter.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Mic1Eq.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Mic2Eq.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicAntiFeedback.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicAttenuationCombined.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicAttenuationIndividual.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicAttenuationSoftware.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicFxAmount.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicFxSection.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicFxSelectEffect.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicOtherSection.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicTalkoverLevel.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicTalkoverResume.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicThreshold.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicToBooth.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicToHeadphones.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MicToZone.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MirrorFxBanks.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MotorizedPlatterStart.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MotorizedPlatterTorque.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/MoveCueToLoopIn.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/NeedleLock.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/NoiseSweepLevel.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/NudgeSensitivity.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/OnAirMode.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/OtherUpdates.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/OutputEQ.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PadLock.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PadsViewEnable.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PausedHotCueBehaviour.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PausedSavedLoopBehavior.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PerformanceLibraryEnable.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PerformanceViewEnable.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PitchBendBehavior.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PitchControlType.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PlatterCalibration.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PlayerNumber.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PlayheadPosition.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PlaylistCrossfadeTime.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PrefsSavePreferences.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/PreviewVolume.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ProfileIndicators.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ResetEffects.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ResetPlayedTracks.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SamplerOutput.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SavedLoopBehaviour.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ScratchMode.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ScreenBrightness.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ScreenBrightnessOnBattery.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ScreensaverEntry.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SendMicToSpeakers.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/ShowLayerB.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SplitCueOutput.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/StemFxBehavior.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/StemsList.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/StopTime.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SumToMono.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SweepFxSettings.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SyncButtonAction.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SyncIndicator.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/SyncMode.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Time.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TimeFormat.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TimeZone.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TimeZoneAutoset.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Today.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackEndWarning.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackOverviewStyle.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackPreview.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackSpeed.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackStartPosition.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TrackTitle.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TransitionFxDisarm.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TransitionFxSection.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TransitionFxSelectEffect.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/TurntableMode.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/Update.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/UpdateFirmware.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/VUMeterMode.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/WaveformCount.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/WaveformOrientation.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/WaveformStyle.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/XFaderCutInLeft.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/XFaderCutInRight.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/private/ConsoleColorSelect.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/private/DualLayerColorSelect.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/Entries/private/PrefsColorWheelText.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/LibraryTabContent.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/MixerTabContent.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/PlaybackTabContent.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/SafetyTabContent.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/ControlCenter/Tabs/Preferences/ServicesTabContent.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/DateTime/TimeZoneSelect.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/DeckInfos/Components/ViewSwitchButtons.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/DriveSelect/CloudStorageSelect.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/EngineConnect/EngineConnect.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/EngineConnect/Layer.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MainView/CompactBrowser/CompactBrowser.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MainView/Components/AutoPlay.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MainView/Components/JP07SyncIndicator.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MainView/Fx/DJFxSpinner.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MainView/Fx/SweepFxSelectCarousel.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MainView/Fx/TransitionFxSelectCarousel.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MainView/PlaylistDeckTracklist/ErrorOverlay.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MainView/PlaylistDeckTracklist/PlaylistDeckTracklist.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Match/MatchSettingsDeckEntry.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Match/MatchSettingsFollowLeadEntry.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Match/MatchSettingsHeader.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MixerMenu/Items/AdvancedButton.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MixerMenu/MixerMenu.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MixerMenu/Pages/ChannelsPageItems/CrossfaderAssign.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MixerMenu/Pages/ChannelsPageItems/FxAssign.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MixerMenu/Pages/ChannelsPageItems/InputSelect.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MixerMenu/Pages/CrossfaderPage/Items/FaderStartLeft.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MixerMenu/Pages/CrossfaderPage/Items/FaderStartRight.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MixerMenu/Pages/CrossfaderPage/Items/MixerMenuCrossfaderCurve.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/MixerMenuMicAntiFeedback.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/MixerMenuMicFxAmount.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/MixerMenuSendMicToSpeakers.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/SendMicTo.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/SendMicToBooth.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/SendMicToHeadphones.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Items/SendMicToZone.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MixerMenu/Pages/MicrophonePage/Sections/MicrophoneGeneralSection.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Items/MainVUMeter.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Items/MixerMenuOutputEQEntry.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Items/OutputGain.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Items/SendToZoneOut.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Sections/OutputGeneralSection.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/MixerMenu/Pages/OutputPage/Sections/RoutingSection.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/OnBoarding/OutOfBoxUpdateBuildNotAvailable.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/OnBoarding/OutOfBoxUpdateBuildVersionDownload.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/OnBoarding/OutOfBoxUpdateProfileLogin.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/OnBoarding/OutOfBoxWelcome.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/OutputEQ/OutputEQFooter.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/OutputEQ/OutputEQOverlay.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Preferences/Components/ColorWheelText.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Preferences/Components/JP07PlayerColorSelect.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Preferences/Components/RebootToUpdateEntry.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Preferences/Components/SavePreferences.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Preferences/Components/SoundSwitchEntry.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Profiles/NoInternetPanel.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Profiles/PairingInfoPanel.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Profiles/ProfilesLoginHeader.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Profiles/ProfilesPairingContent.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Profiles/ProfilesStreamingProviderPairingContent.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Profiles/ProfilesSuccessfulContent.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Profiles/SearchingPanel.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/RecordingView/RecDestinationSelect.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/RecordingView/RecInterruptedDialog.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/RemoteDeckPicker/RemoteDeckPickerDeck.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/SelectPlaylistDeckMenu/SelectPlaylistDeckInfoGrid.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/StatusBar/Buttons/CancelSearchButton.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/StorageMode/StorageModeOverlay.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Streaming/CloudDialog.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Streaming/CloudUtilityDialog.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Streaming/OfflineLibraryAuthorizationEntry.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Streaming/OfflineLibraryManagementDialog.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Streaming/Streaming.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Streaming/StreamingAcceptDenyDialog.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Streaming/StreamingConnectedAccountsDialog.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Streaming/StreamingDialog.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Streaming/StreamingFiles.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Streaming/StreamingFilter.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Streaming/StreamingLoginDialog.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Streaming/StreamingNoSourceAvailableDialog.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Streaming/StreamingPairingDialog.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Streaming/StreamingPlaylists.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/Streaming/StreamingUtilityDialog.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/TouchFx/TouchFxViewLowerBar.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/WifiSelect/WifiInformationDialog.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/WifiSelect/WifiListEntry.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/WifiSelect/WifiLoginDialog.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/WifiSelect/WifiLoginFailed.qml"
+    },
+    {
+      "path": "Skins/Embedded/Views/WifiSelect/WifiSelectHeader.qml"
+    },
+    {
+      "path": "Skins/EngineOS/UI/CompositeControls/CrossfaderCalibration/CrossfaderCalibrationView.qml"
+    },
+    {
+      "path": "Skins/EngineOS/UI/CompositeControls/Deck/MicroDeck.qml"
+    },
+    {
+      "path": "Skins/EngineOS/UI/CompositeControls/MediaDeck/ComputerDeckInfo.qml"
+    },
+    {
+      "path": "Skins/EngineOS/UI/Controls/IdCard.qml"
+    }
+  ],
+  "skipped": [
+    {
+      "path": "Skins/Embedded/Views/RecordingView/RecordingView.qml",
+      "reason": "Mod Hub validator mistakes a quote in a JS regular expression for an unterminated string"
+    }
+  ]
+}

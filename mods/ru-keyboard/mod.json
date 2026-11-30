@@ -1,11 +1,12 @@
 {
   "id": "ru-keyboard",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "author": "matweykin",
   "category": "ui",
-  "name": "Russian / English Keyboard",
-  "description": "RU/EN on-screen keyboard for original PRIME 4 (JC11), EngineX OS 5.3.0.5 / official UI base 5.3.0. Basic input and USB search confirmed on one physical PRIME 4.",
+  "name": "Russian DJ UI + RU/EN Keyboard",
+  "description": "Russian DJ terminology for EngineX menus plus the RU/EN on-screen keyboard. Original PRIME 4 (JC11), EngineX OS 5.3.0.5. USB search was confirmed on one physical unit.",
   "license": "GPL-3.0-only",
+  "script": "install-ui.sh",
   "qmlFiles": {
     "qml/Keyboard.qml": "Skins/Embedded/Items/Keyboard.qml",
     "qml/main.qml": "QtQuick/VirtualKeyboard/content/layouts/EngineOS/en_US/main.qml",

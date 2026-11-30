@@ -1,34 +1,24 @@
-# Russian / English Keyboard for PRIME 4
+# Russian DJ UI + RU/EN Keyboard for PRIME 4
 
-Версия **0.1.1**. Мод экранной клавиатуры для оригинального **Denon DJ PRIME 4 (JC11)** с **EngineX OS 5.3.0.5**, официальная UI-база **Engine OS 5.3.0 / Qt 6.7.2**.
+Version **0.2.0**, for original **Denon DJ PRIME 4 (JC11)** with **EngineX OS 5.3.0.5 r1** and the included English UI pack.
 
-**Базовая работа раскладки и поиска по USB подтверждена владельцем одного физического PRIME 4 30.11.2026.** QML-код 0.1.1 идентичен установленной версии 0.1.0; изменены метаданные и документация.
+This Mod Hub package adds selected Russian device labels/dialogs and keeps the established on-screen RU/EN keyboard.
 
-## Возможности
+## Features
 
-- Кнопки **RU / EN**, все 33 русские буквы. «Ё» отдельно в нижнем ряду.
-- Shift, Backspace с повтором, Enter, цифры, символы и пунктуация.
-- Язык сохраняется при закрытии клавиатуры и переходе к символам; при перезапуске Engine снова EN.
-- Ограниченные латинские, URL/email и числовые поля не получают русскую раскладку.
+- Russian labels and messages for translated QML resources; common DJ terms remain in English where they are the clearest choice.
+- RU/EN keyboard with 33 Cyrillic letters, «Ё», symbols, digits and Shift. Track metadata and names are not translated.
+- Translation of the large main QML window uses a short reversible lifecycle script: it checks the exact base hash, keeps the original, installs an atomically copied resource and restores it when disabled.
+- The other QML files use the existing Mod Hub overlay and its backups. No firmware image or signature is modified.
 
-Мод заменяет три QML-ресурса. Скриптов, сетевых запросов, изменения базы или аудиокода нет. Язык меню и раскладка физической USB-клавиатуры не меняются.
+## Install and remove
 
-## Установка
+Upload the archive in EngineX Mod Hub, enable **Russian DJ UI + RU/EN Keyboard**, stop playback and restart Engine UI. To remove it, disable the mod and restart Engine UI. See the project [installation guide](https://github.com/matweykin/denon-prime4-stems-ru-keyboard/blob/main/INSTALL.md).
 
-Требуется уже установленный **EngineX OS**. Открыть веб-консоль по адресу и с кодом из Settings → About / Update. Через **EngineX Mod Hub** загрузить `ru-keyboard-0.1.1.tar.gz`, включить **Russian / English Keyboard** и перезапустить интерфейс при остановленном воспроизведении.
+## Compatibility and limits
 
-Мод можно отключить или удалить в Mod Hub; штатная клавиатура возвращается после перезапуска. Архив мода не используется как образ в Firmware Update.
+Built from the signed EngineX 5.3.0.5 r1 PRIME 4 UI pack. Other models and versions are unsupported. The lifecycle installer refuses to change the main window if its hash differs or another mod overlays the same resource. Text inside Engine's closed C++ code is unchanged. This v0.2.0 translation has not yet been confirmed on the physical user's deck.
 
-[Полная инструкция](https://github.com/matweykin/denon-prime4-stems-ru-keyboard/blob/main/INSTALL.md) · [Исходники и тесты](https://github.com/matweykin/denon-prime4-stems-ru-keyboard)
+The keyboard QML was first confirmed on one physical PRIME 4 in 0.1.0.
 
-## Ограничения
-
-Мод добавляет ввод кириллицы, но не меняет правила поиска Engine OS. Полное совпадение регистра, «е/ё», транслитерация и все сочетания полей отдельно не проверены. Длительное воспроизведение, все четыре деки, другие моды, модели и версии EngineX отдельно не проверялись.
-
-Перед обновлением EngineX отключить мод. Хеши штатных трёх ресурсов записаны в `upstream-sha256.json`; сборщик сверяет их, а Mod Hub на устройстве не выполняет такую проверку версии автоматически.
-
-## Авторство
-
-Мод и документация: [matweykin](https://github.com/matweykin). Основа английской раскладки и символов: The Qt Company, уведомления сохранены. Производный мод — **GPL-3.0-only**, текст лицензии в LICENSE.
-
-EngineX OS, загрузчик модов и stems: [Cd1s / EngineX-OS](https://github.com/Cd1s/EngineX-OS). Прошивка не входит в пакет клавиатуры.
+EngineX OS and the Mod Hub belong to [Cd1s / EngineX-OS](https://github.com/Cd1s/EngineX-OS). This derivative is GPL-3.0-only.
