@@ -1,0 +1,12 @@
+/EngineX-OS/
+/work/
+/tmp/
+/.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+*.img
+*.ext2
+*.so

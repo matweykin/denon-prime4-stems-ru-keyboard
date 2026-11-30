@@ -1,0 +1,2 @@
+module Planck
+singleton PlanckGUI 1.0 PlanckGUI.qml
